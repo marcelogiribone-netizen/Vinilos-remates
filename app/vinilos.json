@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T01:56:24.795Z",
+  "generado": "2026-11-29T13:03:09.342Z",
   "fallos": 0,
   "remates": [
     {
@@ -15,7 +15,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8522",
       "totalLotes": 255,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8475",
@@ -67,7 +67,78 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
+    },
+    {
+      "id": "8597",
+      "nombre": "COLECCIONABLES - HOY DOMINGO 29 de junio 19hs - NO SE PUEDE OFERTAR DESDE REMOTES, para ofertar debe ingresar a ARECHAGA.COM.UY - Exhibición de lunes a viernes de 10 a 18hs en Gral Flores 3491.",
+      "empresa": "Remates Arechaga",
+      "departamento": "Montevideo",
+      "lugar": "Gral Flores 3491, Montevideo",
+      "fecha": "29/11/2026, 19:00",
+      "fechaISO": "2026-11-29T22:00:00.000Z",
+      "timestamp": 1795989600,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8597",
+      "totalLotes": 204,
+      "vinilos": [
+        {
+          "id": 1242733,
+          "lote": "170",
+          "titulo": "Antiguo álbum de figurantas de \"El País Concurso 75° aniversario del club atlético peñarol 1891-1966\" tiene la tapa un poco averiada y le faltan solo 3 figuritas.",
+          "descripcion": null,
+          "artista": null,
+          "album": "El País Concurso 75° aniversario del club atlético peñarol 1891-1966",
+          "sello": null,
+          "anio": "1966",
+          "moneda": "$",
+          "base": 300,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242733/3fac7083850471acc68abbaa630d7335.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8597?lote=170",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1966"
+          ]
+        },
+        {
+          "id": 1242735,
+          "lote": "172",
+          "titulo": "Álbum con varas imágenes postales de diferentes partes del antiguo Montevideo.",
+          "descripcion": null,
+          "artista": null,
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 250,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242735/1ccee6d96b0ba30990a052062ad9f14c.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8597?lote=172",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        },
+        {
+          "id": 1242752,
+          "lote": "189",
+          "titulo": "Dos albumes de fotos militares, uno de ellos con hojas sueltas fuera de eso en buen estado general",
+          "descripcion": null,
+          "artista": null,
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 600,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242752/b015491ece968a3d50bda6ee3eccbd81.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8597?lote=189",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        }
+      ],
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8532",
@@ -82,11 +153,11 @@
       "url": "https://www.remotes.com.uy/participar/remate/8532",
       "totalLotes": 188,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8537",
-      "nombre": "Se cuelgan fotos y medidas hasta la noche del sabado. REMATAZO!!! Remates Nenhof, antigüedades, coleccionismo, bazar, adornos y más.",
+      "nombre": "REMATAZO!!! Remates Nenhof, antigüedades, coleccionismo, bazar, adornos y más.",
       "empresa": "Nenhof",
       "departamento": "Montevideo",
       "lugar": "Gregorio Suárez 2772, Montevideo",
@@ -97,7 +168,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8537",
       "totalLotes": 305,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8546",
@@ -131,7 +202,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8535",
@@ -202,7 +273,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8506",
@@ -217,7 +288,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8506",
       "totalLotes": 171,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8566",
@@ -230,7 +301,7 @@
       "timestamp": 1796234400,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8566",
-      "totalLotes": 102,
+      "totalLotes": 103,
       "vinilos": [
         {
           "id": 1241365,
@@ -251,7 +322,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8549",
@@ -266,7 +337,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8549",
       "totalLotes": 96,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8410",
@@ -281,7 +352,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8410",
       "totalLotes": 192,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8229",
@@ -296,7 +367,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8229",
       "totalLotes": 264,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8480",
@@ -330,7 +401,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8563",
@@ -345,7 +416,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8563",
       "totalLotes": 50,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "7448",
@@ -360,7 +431,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/7448",
       "totalLotes": 262,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8483",
@@ -1922,7 +1993,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8200",
@@ -1937,7 +2008,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8200",
       "totalLotes": 240,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8439",
@@ -1952,7 +2023,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8439",
       "totalLotes": 49,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8467",
@@ -2214,7 +2285,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8589",
@@ -2248,7 +2319,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8484",
@@ -2397,7 +2468,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8562",
@@ -2431,7 +2502,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "7651",
@@ -5570,7 +5641,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8513",
@@ -5622,7 +5693,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     },
     {
       "id": "8128",
@@ -5637,7 +5708,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8128",
       "totalLotes": 82,
       "vinilos": [],
-      "datosDe": "2026-11-29T01:56:24.795Z"
+      "datosDe": "2026-11-29T13:03:09.342Z"
     }
   ]
 }
