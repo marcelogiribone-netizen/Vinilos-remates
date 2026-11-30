@@ -1,209 +1,7 @@
 {
-  "generado": "2026-11-29T13:03:09.342Z",
+  "generado": "2026-11-30T02:34:57.096Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8522",
-      "nombre": "REMATE DE LIQUIDACIÓN POR MUDANZA!!! MUCHOS ARTÍCULOS DE DIFERENTES RUBROS, LIBROS, ADORNOS, JUEGOS, ANTIGÜEDADES Y MUCHO MÁS!!!! TODO SALE CON BASE DE 100 PESOS!!! NO TE LO PIERDAS!!! IDEAL REVENDEDORES!!!! Seguime en Instagram para estar informado/a @rematadorperujo",
-      "empresa": "Jorge Perujo",
-      "departamento": "Montevideo",
-      "lugar": "Lima 1368/1370, Montevideo",
-      "fecha": "29/11/2026, 11:00",
-      "fechaISO": "2026-11-29T14:00:00.000Z",
-      "timestamp": 1795960800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8522",
-      "totalLotes": 255,
-      "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
-    },
-    {
-      "id": "8475",
-      "nombre": "Atención !!  Importante Subasta   Antigüedades , Platería Criolla, Numismatica , coleccionables, Arte y Joyas . Ya Podes Dejar Tu Pre Oferta.Hacemos envíos a todo el país. Faltan Subir Lotes",
-      "empresa": "Escritorio de Remates CV",
-      "departamento": "Colonia",
-      "lugar": "Leyenda Patria , Colonia",
-      "fecha": "29/11/2026, 17:00",
-      "fechaISO": "2026-11-29T20:00:00.000Z",
-      "timestamp": 1795982400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8475",
-      "totalLotes": 720,
-      "vinilos": [
-        {
-          "id": 1233816,
-          "lote": "522",
-          "titulo": "7 álbumes de figuritas incompletos, sanos. 3 de niños y 4 de futbol.",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "U$S",
-          "base": 15,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1233816/1974a2ac0c9b0e9f04fe1672d5d428dc.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8475?lote=522",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        },
-        {
-          "id": 1234573,
-          "lote": "602",
-          "titulo": "13 discos vinilos música años 1970s, excelente estado, Los Plateros,  Demis Roussos, etc y compilados autores varios,",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "U$S",
-          "base": 13,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1234573/aefc2a366f656fc58275eacefb643056.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8475?lote=602",
-          "motivos": [
-            "dice \"vinilo\""
-          ]
-        }
-      ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
-    },
-    {
-      "id": "8597",
-      "nombre": "COLECCIONABLES - HOY DOMINGO 29 de junio 19hs - NO SE PUEDE OFERTAR DESDE REMOTES, para ofertar debe ingresar a ARECHAGA.COM.UY - Exhibición de lunes a viernes de 10 a 18hs en Gral Flores 3491.",
-      "empresa": "Remates Arechaga",
-      "departamento": "Montevideo",
-      "lugar": "Gral Flores 3491, Montevideo",
-      "fecha": "29/11/2026, 19:00",
-      "fechaISO": "2026-11-29T22:00:00.000Z",
-      "timestamp": 1795989600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8597",
-      "totalLotes": 204,
-      "vinilos": [
-        {
-          "id": 1242733,
-          "lote": "170",
-          "titulo": "Antiguo álbum de figurantas de \"El País Concurso 75° aniversario del club atlético peñarol 1891-1966\" tiene la tapa un poco averiada y le faltan solo 3 figuritas.",
-          "descripcion": null,
-          "artista": null,
-          "album": "El País Concurso 75° aniversario del club atlético peñarol 1891-1966",
-          "sello": null,
-          "anio": "1966",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242733/3fac7083850471acc68abbaa630d7335.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8597?lote=170",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1966"
-          ]
-        },
-        {
-          "id": 1242735,
-          "lote": "172",
-          "titulo": "Álbum con varas imágenes postales de diferentes partes del antiguo Montevideo.",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 250,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242735/1ccee6d96b0ba30990a052062ad9f14c.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8597?lote=172",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        },
-        {
-          "id": 1242752,
-          "lote": "189",
-          "titulo": "Dos albumes de fotos militares, uno de ellos con hojas sueltas fuera de eso en buen estado general",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 600,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242752/b015491ece968a3d50bda6ee3eccbd81.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8597?lote=189",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        }
-      ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
-    },
-    {
-      "id": "8532",
-      "nombre": "📢Liquidación por venta de 2 importantes  propiedades con mobiliario rústico y de estilo,  antiguedades,  pintura,  iluminación,  gran variedad de vajilla, cristalería,  platina, objetos coleccionables, Roble, pinotéa, muebles franceses,  sillones de cuero.,......",
-      "empresa": "ElEjido",
-      "departamento": "MONTEVIDEO",
-      "lugar": "EJIDO 932, MONTEVIDEO",
-      "fecha": "29/11/2026, 19:30",
-      "fechaISO": "2026-11-29T22:30:00.000Z",
-      "timestamp": 1795991400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8532",
-      "totalLotes": 188,
-      "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
-    },
-    {
-      "id": "8537",
-      "nombre": "REMATAZO!!! Remates Nenhof, antigüedades, coleccionismo, bazar, adornos y más.",
-      "empresa": "Nenhof",
-      "departamento": "Montevideo",
-      "lugar": "Gregorio Suárez 2772, Montevideo",
-      "fecha": "29/11/2026, 19:30",
-      "fechaISO": "2026-11-29T22:30:00.000Z",
-      "timestamp": 1795991400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8537",
-      "totalLotes": 305,
-      "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
-    },
-    {
-      "id": "8546",
-      "nombre": "Una Subasta súper variada con oportunidades en antigüedades, coleccionismo, electrónica, bazar y automotor, que incluye máquina de coser antigua Singer alemana de los años 70 con tapa de madera, pieza conmemorativa El Gallito Luis en metal macizo, lotes de lentes antiguos y de aumento con estuches, teléfonos fijos e inalámbricos, captor de llamadas, DVD portátil North Tech, bandejas de melamina selladas y chicotes para auto de 200AMP. Seguí la transmisión en vivo por remotes.com.uy con envíos a todo el país",
-      "empresa": "Flores Montaña Subastas",
-      "departamento": "SALTO",
-      "lugar": "SALTO, SALTO",
-      "fecha": "29/11/2026, 20:00",
-      "fechaISO": "2026-11-29T23:00:00.000Z",
-      "timestamp": 1795993200,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8546",
-      "totalLotes": 107,
-      "vinilos": [
-        {
-          "id": 1234039,
-          "lote": "92a",
-          "titulo": "DVD portátil como nuevo funcionando (disco de juegos Shostik parece no funcionar); incluye cables, auriculares, manual y cargador para auto (no trae cargador de pared).",
-          "descripcion": "DVD portátil marca North Tech como nuevo y funcionando, con pantalla abatible, botonera de control, joystick, cables, auriculares, manual y cargador para auto (no incluye cargador de pared; el disco de juegos/joystick parece no funcionar). Ideal para entretenimiento en viajes o automóvil, reproducción multimedia, hogar, colección de electrónica o reventa.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 600,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1234039/52ef151509160df2279eeec0f5248157.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8546?lote=92a",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        }
-      ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
-    },
     {
       "id": "8535",
       "nombre": "GRAN REMATE ANTIGUEDADES Y COLECCIONABLES",
@@ -215,7 +13,7 @@
       "timestamp": 1796073300,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8535",
-      "totalLotes": 151,
+      "totalLotes": 157,
       "vinilos": [
         {
           "id": 1231979,
@@ -246,7 +44,7 @@
           "anio": null,
           "moneda": "$",
           "base": 100,
-          "oferta": 100,
+          "oferta": 110,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1231980/0ba9718e0d252e197169f646de621a8e.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8535?lote=131",
           "motivos": [
@@ -273,7 +71,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8506",
@@ -288,7 +86,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8506",
       "totalLotes": 171,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8566",
@@ -301,7 +99,7 @@
       "timestamp": 1796234400,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8566",
-      "totalLotes": 103,
+      "totalLotes": 101,
       "vinilos": [
         {
           "id": 1241365,
@@ -322,7 +120,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8549",
@@ -337,7 +135,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8549",
       "totalLotes": 96,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8410",
@@ -352,7 +150,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8410",
       "totalLotes": 192,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8229",
@@ -367,7 +165,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8229",
       "totalLotes": 264,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8480",
@@ -401,7 +199,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8563",
@@ -416,7 +214,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8563",
       "totalLotes": 50,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "7448",
@@ -431,7 +229,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/7448",
       "totalLotes": 262,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8483",
@@ -513,7 +311,7 @@
           "anio": null,
           "moneda": "$",
           "base": 200,
-          "oferta": null,
+          "oferta": 200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222688/8ae05a0e2cef9b43f3c4516e6a26282c.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=99",
           "motivos": [
@@ -1993,7 +1791,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8200",
@@ -2008,7 +1806,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8200",
       "totalLotes": 240,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8439",
@@ -2023,7 +1821,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8439",
       "totalLotes": 49,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8467",
@@ -2285,7 +2083,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8589",
@@ -2319,7 +2117,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8484",
@@ -2468,7 +2266,37 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
+    },
+    {
+      "id": "8603",
+      "nombre": "DEMENCIAL REMATE DE MIL AUTITOS A ESCALA DE COLECCION, SUCESION DE GRAN COLECCIONISTA EX PRESIDENTE DE CUAS (Club Uruguayo de Automóviles Sport) Marcelo Burghi. DÍA 1",
+      "empresa": "Rincón del Vintage",
+      "departamento": "Montevideo",
+      "lugar": "Av. Rivera 3025 y Llambi, Montevideo",
+      "fecha": "07/12/2026, 18:45",
+      "fechaISO": "2026-12-07T21:45:00.000Z",
+      "timestamp": 1796679900,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8603",
+      "totalLotes": 251,
+      "vinilos": [],
+      "datosDe": "2026-11-30T02:34:57.096Z"
+    },
+    {
+      "id": "8591",
+      "nombre": "GRAN REMATE!!! Multirubro. Articulos Variados Todo nuevo sin uso. Atención Revendedores. Mercaderia a la Vista y sin reclamo. Los lotes tienen la base de la unidad pero debe de llevar todas las unidades que comprende el lote. Articulos del Hogar, BARRAS, decoracion, tecnología, electrodomesticos, perfumes, juguetes y muchos articulos mas. Sigo subiendo lotes hasta último momento. Se envía a todo el país. El envío lo abona al recibir.",
+      "empresa": "Claudia Fabiana Rodríguez Rodríguez",
+      "departamento": "Montevideo",
+      "lugar": "Palmar 2154, Montevideo",
+      "fecha": "08/12/2026, 20:00",
+      "fechaISO": "2026-12-08T23:00:00.000Z",
+      "timestamp": 1796770800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8591",
+      "totalLotes": 987,
+      "vinilos": [],
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8562",
@@ -2502,7 +2330,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "7651",
@@ -5641,7 +5469,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8513",
@@ -5693,7 +5521,7 @@
           ]
         }
       ],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     },
     {
       "id": "8128",
@@ -5708,7 +5536,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8128",
       "totalLotes": 82,
       "vinilos": [],
-      "datosDe": "2026-11-29T13:03:09.342Z"
+      "datosDe": "2026-11-30T02:34:57.096Z"
     }
   ]
 }
