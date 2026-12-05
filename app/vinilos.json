@@ -1,1672 +1,7 @@
 {
-  "generado": "2026-12-04T10:35:42.885Z",
+  "generado": "2026-12-05T02:50:17.854Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8483",
-      "nombre": "✅ MAÑANA Espectacular Remate de Coleccionables,Vintage y Discos.",
-      "empresa": "Valentina Rodríguez",
-      "departamento": "Montevideo",
-      "lugar": "Saint Bois 4623 esq. Cam. Corrales, Montevideo",
-      "fecha": "04/12/2026, 15:00",
-      "fechaISO": "2026-12-04T18:00:00.000Z",
-      "timestamp": 1796407200,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8483",
-      "totalLotes": 179,
-      "vinilos": [
-        {
-          "id": 1222685,
-          "lote": "96",
-          "titulo": "96) Disco Simple 7  ( El Sindikato)",
-          "descripcion": null,
-          "artista": "El Sindikato",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222685/d549089edc522c1d531b01462d226b52.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=96",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1222686,
-          "lote": "97",
-          "titulo": "97) Disco de Rock Uruguayo  ( Q R X )  No Rompas 1987 Sondor",
-          "descripcion": null,
-          "artista": "Q R X",
-          "album": null,
-          "sello": "Sondor",
-          "anio": "1987",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 350,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222686/1aaafd7c39ec31313231d997e6eebfca.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=97",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1987"
-          ]
-        },
-        {
-          "id": 1222687,
-          "lote": "98",
-          "titulo": "98) Disco LP ( Kenny Rogers ) Share You Love Contiene Insert  1981 Made in USA",
-          "descripcion": null,
-          "artista": "Kenny Rogers",
-          "album": null,
-          "sello": null,
-          "anio": "1981",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222687/9fc6827a2a757108aeb039471770adef.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=98",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1981"
-          ]
-        },
-        {
-          "id": 1222688,
-          "lote": "99",
-          "titulo": "99) Disco LP ( Kenny Rogers) Greatest Hits  Made in USA",
-          "descripcion": null,
-          "artista": "Kenny Rogers",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222688/8ae05a0e2cef9b43f3c4516e6a26282c.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=99",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222689,
-          "lote": "100",
-          "titulo": "100) Disco LP ( Ray Parker Jr) Radio 1980 Made in USA",
-          "descripcion": null,
-          "artista": "Ray Parker Jr",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222689/e92b3fae41eeeead969cac05117694f2.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=100",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222692,
-          "lote": "103",
-          "titulo": "103) Tres Discos LP Ensaladas ( 25 Jahre Hitparade International) Alemania en el año 1976  Edición Tríptico  Se despliega en tres tapas",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1976",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222692/023b2735f402243d55b6f9a4641fd704.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=103",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1976"
-          ]
-        },
-        {
-          "id": 1222693,
-          "lote": "104",
-          "titulo": "104) Dos Discos ensaladas cladicas  De Rock & Pop Ampliar foto para mirar títulos",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 350,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222693/694919d4d952cba74e9e19647dd7b366.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=104",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1222694,
-          "lote": "105",
-          "titulo": "105) Dos Disco LP ( Ensaladas de Pop y Rock ) Ampliar Fotografías para mirar títulos",
-          "descripcion": null,
-          "artista": "Ensaladas de Pop y Rock",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222694/ff6f48800599e4d1929c1c0a7c325bdc.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=105",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222695,
-          "lote": "106",
-          "titulo": "106) Disco LP Ensalada Super Sonic  1975 England. Ampliar Fotografías para mirar títulos",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1975",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222695/67e63bc2b303ea5e8e6244a798d36cca.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=106",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1975"
-          ]
-        },
-        {
-          "id": 1222696,
-          "lote": "107",
-          "titulo": "107) Disco LP Ensalada  ( Italo Disco ) Alemania 1987 Ampliar Fotografías para mirar títulos",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1987",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222696/e4a3670f38dac728523a671dbe89e3b3.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=107",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1987"
-          ]
-        },
-        {
-          "id": 1222697,
-          "lote": "108",
-          "titulo": "108) Disco LP Ensalada  ( Hit Machine) Exitos de la TV y Radio  Edición Alemania,sin fecha",
-          "descripcion": null,
-          "artista": "Hit Machine",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222697/5bedd8e87bf5cf12506a25d819752efc.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=108",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222698,
-          "lote": "109",
-          "titulo": "109) Dos discos LP ( John Denver's ) Incluye el Greatest Hits  Ediciónes Uruguayas",
-          "descripcion": null,
-          "artista": "John Denver's",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222698/22a7468ade901eea48ddab72c6e2779b.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=109",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222699,
-          "lote": "110",
-          "titulo": "110) Dos Discos LP ( The Bee Gees ) Ediciónes Uruguaya  1973 - 1977",
-          "descripcion": null,
-          "artista": "The Bee Gees",
-          "album": null,
-          "sello": null,
-          "anio": "1973",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222699/5aa96eb06414016f4633b284f56bb9f8.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=110",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1973"
-          ]
-        },
-        {
-          "id": 1222700,
-          "lote": "111",
-          "titulo": "111) Dos Discos LP ( The Bee Gees ) Ediciónes Uruguaya 1977 - 1979",
-          "descripcion": null,
-          "artista": "The Bee Gees",
-          "album": null,
-          "sello": null,
-          "anio": "1977",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222700/b833969869b5b307814cfd3ec8fee125.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=111",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1977"
-          ]
-        },
-        {
-          "id": 1222701,
-          "lote": "112",
-          "titulo": "112) Discos Álbum Doble  ( Ensaladas CBS & WEA ) Tiene marquitas de uso. Ampliar Fotografías para mirar títulos",
-          "descripcion": null,
-          "artista": "Ensaladas CBS & WEA",
-          "album": null,
-          "sello": "CBS",
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222701/d33a333ea6757a8ada4fa2e15327af53.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=112",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        },
-        {
-          "id": 1222702,
-          "lote": "113",
-          "titulo": "113) Discos Álbum Doble  ( Bee Gees) Greatest Hits  1979 Made in USA  Ampliar fotografías para mirar títulos. Pequeño desgaste en Cubierta",
-          "descripcion": null,
-          "artista": "Bee Gees",
-          "album": null,
-          "sello": null,
-          "anio": "1979",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222702/3539def0a17fd5751baf0ebc96ee6325.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=113",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1979"
-          ]
-        },
-        {
-          "id": 1222703,
-          "lote": "114",
-          "titulo": "114) Discos Álbum Doble  ( Bee Gees) ( ODESA ) 1969 Made in España Pequeño desgaste en Cubierta",
-          "descripcion": null,
-          "artista": "Bee Gees",
-          "album": null,
-          "sello": null,
-          "anio": "1969",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222703/f84a9af4ae52337e564e84f36d9ef863.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=114",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1969"
-          ]
-        },
-        {
-          "id": 1222704,
-          "lote": "115",
-          "titulo": "115) Discos Álbum Doble  ( Bee Gees) Greatest Hits  Industria Argentina  Sin fecha",
-          "descripcion": null,
-          "artista": "Bee Gees",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222704/2877eefcef51cfb2b2e5fb0b405e42d0.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=115",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        },
-        {
-          "id": 1222705,
-          "lote": "116",
-          "titulo": "116) Disco Maxi 12  ( Love Drops ) 1991 Made in USA",
-          "descripcion": null,
-          "artista": "Love Drops",
-          "album": null,
-          "sello": null,
-          "anio": "1991",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222705/822426f16d733f6df3ef6d3ca76cfe60.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=116",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1991"
-          ]
-        },
-        {
-          "id": 1222706,
-          "lote": "117",
-          "titulo": "117) Disco Maxi 12  ( ZOE ) Sun Shine On A Rainy Day 1990 Made in England",
-          "descripcion": null,
-          "artista": "ZOE",
-          "album": null,
-          "sello": null,
-          "anio": "1990",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222706/2bc543336391a3258336671a15e04815.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=117",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1990"
-          ]
-        },
-        {
-          "id": 1222707,
-          "lote": "118",
-          "titulo": "118) Disco Maxi 12  ( DOMINOE) HERE I AM  1987 Made in Germany",
-          "descripcion": null,
-          "artista": "DOMINOE",
-          "album": null,
-          "sello": null,
-          "anio": "1987",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222707/d69da5516b85edfd3ecb4b576a7cdb59.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=118",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1987"
-          ]
-        },
-        {
-          "id": 1222708,
-          "lote": "119",
-          "titulo": "119) Disco Maxi 12  ( Talking Head) Con Tapa Génerica  Ampliar Fotografías  1984 Made in England",
-          "descripcion": null,
-          "artista": "Talking Head",
-          "album": null,
-          "sello": null,
-          "anio": "1984",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222708/d0fde3f2893b949e9521084a6f2b322b.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=119",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1984"
-          ]
-        },
-        {
-          "id": 1222709,
-          "lote": "120",
-          "titulo": "120) Disco Maxi 12 ( Figures On Beach ) Accidentally 4Th Street. 1989 Made in USA",
-          "descripcion": null,
-          "artista": "Figures On Beach",
-          "album": null,
-          "sello": null,
-          "anio": "1989",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222709/1eee9d2a5688aa7bb29c76e9bd78f136.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=120",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1989"
-          ]
-        },
-        {
-          "id": 1222710,
-          "lote": "121",
-          "titulo": "121) Disco Picture Maxi ( Valerie Dore ) The Night  2023 Made in Germany",
-          "descripcion": null,
-          "artista": "Valerie Dore",
-          "album": null,
-          "sello": null,
-          "anio": "2023",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 500,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222710/6c4e2141c3b9dd90de172bec093e22ae.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=121",
-          "motivos": [
-            "dice \"disco\"",
-            "año 2023"
-          ]
-        },
-        {
-          "id": 1222711,
-          "lote": "122",
-          "titulo": "122) Disco Ensalada  ( Love Night) Lentos y Románticos Ampliar Fotografías para mirar títulos  1991 Made in Brasil",
-          "descripcion": null,
-          "artista": "Love Night",
-          "album": null,
-          "sello": null,
-          "anio": "1991",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 550,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222711/b22510dffaa6e7497d073c42c0146d71.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=122",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1991"
-          ]
-        },
-        {
-          "id": 1222712,
-          "lote": "123",
-          "titulo": "123) Disco LP Ensalada Para DJ 1987 Industria Uruguaya  Ampliar Fotografías para mirar títulos",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1987",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222712/57eb09681ba5c789a108ae09e7f3cc8b.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=123",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1987"
-          ]
-        },
-        {
-          "id": 1222713,
-          "lote": "124",
-          "titulo": "124) Disco LP Ensalada para DJ  Incluye Chiki Chika Ampliar Fotografías para mirar títulos  Seguramente Pirata. No tiene fecha y país de origen",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 410,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222713/e345ebb3b54301ef713f9101b3f19b26.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=124",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222714,
-          "lote": "125",
-          "titulo": "125) Disco LP. ( Leo Sayer) Thunder In My Heart  Pequeño desgaste en Cubierta. 1977 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Leo Sayer",
-          "album": null,
-          "sello": null,
-          "anio": "1977",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222714/14203174e13c9be7cd857fac04eaca36.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=125",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1977"
-          ]
-        },
-        {
-          "id": 1222715,
-          "lote": "126",
-          "titulo": "126) Disco LP ( People's Choice ) Boogie Down USA  Incluye ( Do It Any Way You Wanna ) 1975 Industria Argentina",
-          "descripcion": null,
-          "artista": "People's Choice",
-          "album": null,
-          "sello": null,
-          "anio": "1975",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222715/3eb632b9666fb7abff158d0a0f47287e.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=126",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1975"
-          ]
-        },
-        {
-          "id": 1222716,
-          "lote": "127",
-          "titulo": "127) Disco LP ( Génesis) A Tuck Of The Tail 1977 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Génesis",
-          "album": null,
-          "sello": null,
-          "anio": "1977",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222716/dfeffe2a8f9c0048794a4f3c0b0c2036.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=127",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1977"
-          ]
-        },
-        {
-          "id": 1222717,
-          "lote": "128",
-          "titulo": "128) Disco LP ( U2 ) Aclaración  La tapa no coincide  El Disco es ( The Joshua Tree 1984",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1984",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222717/d05a358c27726fce84e951488c40190d.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=128",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1984"
-          ]
-        },
-        {
-          "id": 1222718,
-          "lote": "129",
-          "titulo": "129) Disco LP con Inset  ( Neil Diamond ) September Morn ) 1979 Made in USA",
-          "descripcion": null,
-          "artista": "Neil Diamond",
-          "album": null,
-          "sello": null,
-          "anio": "1979",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222718/03cee04309d4ab1d56ef3b29628e455b.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=129",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1979"
-          ]
-        },
-        {
-          "id": 1222719,
-          "lote": "130",
-          "titulo": "130) Disco LP con Inset  ( Jefferson Star Ship ) Nuclear Forniture  1984 Made in USA",
-          "descripcion": null,
-          "artista": "Jefferson Star Ship",
-          "album": null,
-          "sello": null,
-          "anio": "1984",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222719/7490ebbe2b93b0770384979e02465507.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=130",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1984"
-          ]
-        },
-        {
-          "id": 1222720,
-          "lote": "131",
-          "titulo": "131) Disco LP  ( Jefferson Star Ship ) Freedom At Point Zero 1984 Made in USA Edición Gatefold 1980 Industria Brasilera",
-          "descripcion": null,
-          "artista": "Jefferson Star Ship",
-          "album": null,
-          "sello": null,
-          "anio": "1984",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222720/a6bd9e94d217e3d8c9bb796bc499a912.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=131",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1984"
-          ]
-        },
-        {
-          "id": 1222721,
-          "lote": "132",
-          "titulo": "132) Disco LP ( James Taylor) In The Pocket  Incluye ( Shower The People) 1976 Industria Uruguaya  Contiene Insert",
-          "descripcion": null,
-          "artista": "James Taylor",
-          "album": null,
-          "sello": null,
-          "anio": "1976",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222721/112c6433b5f7ca3eb874a338030fa007.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=132",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1976"
-          ]
-        },
-        {
-          "id": 1222722,
-          "lote": "133",
-          "titulo": "133) Disco LP ( James Taylor) 1977 Industria Brasilera",
-          "descripcion": null,
-          "artista": "James Taylor",
-          "album": null,
-          "sello": null,
-          "anio": "1977",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222722/ccf6ce96679f5605862628787523b1a3.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=133",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1977"
-          ]
-        },
-        {
-          "id": 1222723,
-          "lote": "134",
-          "titulo": "134) Disco LP ( BREAD) The Best Of 1974 Made in USA",
-          "descripcion": null,
-          "artista": "BREAD",
-          "album": null,
-          "sello": null,
-          "anio": "1974",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222723/59e920552e3d085985770713bdca54c6.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=134",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1974"
-          ]
-        },
-        {
-          "id": 1222724,
-          "lote": "135",
-          "titulo": "135) Disco LP ( Manfred Man ) ( Watch ) Contiene Insert 1977 Made in Germany",
-          "descripcion": null,
-          "artista": "Manfred Man",
-          "album": null,
-          "sello": null,
-          "anio": "1977",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 500,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222724/1a46d64997f61c2d01ffe8e3f9e3c648.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=135",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1977"
-          ]
-        },
-        {
-          "id": 1222725,
-          "lote": "136",
-          "titulo": "136) Disco LP ( Dr Hook ) Greatest Hits  1980 Made in England  Ampliar Fotografías para mirar títulos",
-          "descripcion": null,
-          "artista": "Dr Hook",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222725/5325a7a10998d4a683e8a02a99fea145.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=136",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222726,
-          "lote": "137",
-          "titulo": "137) Disco LP ( América) Homecoming  1972 Edición Uruguaya",
-          "descripcion": null,
-          "artista": "América",
-          "album": null,
-          "sello": null,
-          "anio": "1972",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222726/a22c066ee0bf5856c3071ae320c28c49.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=137",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1972"
-          ]
-        },
-        {
-          "id": 1222727,
-          "lote": "138",
-          "titulo": "138) Disco LP ( Elton John) 21AT33 Contiene Sobre y Insert  1980 Comunidad Económica Europa. Mantiene pequeño desgaste en Cubierta",
-          "descripcion": null,
-          "artista": "Elton John",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222727/95ed11af577ff0af6b4892ceb0c8eafe.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=138",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222728,
-          "lote": "139",
-          "titulo": "139) Disco LP ( Love And Money) Stranger Kind Of Love Contiene Inser  1988 Made in Holanda",
-          "descripcion": null,
-          "artista": "Love And Money",
-          "album": null,
-          "sello": null,
-          "anio": "1988",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222728/ede8aefc8d5224ab5e83df7b74e04530.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=139",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1988"
-          ]
-        },
-        {
-          "id": 1222729,
-          "lote": "140",
-          "titulo": "140) Disco LP ( Kool & The Gang) Celebration  Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Kool & The Gang",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222729/0c609a7d49625630f816af4fc46ea739.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=140",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222730,
-          "lote": "141",
-          "titulo": "141) Disco LP ( Chicago ) Hot Street  1979 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Chicago",
-          "album": null,
-          "sello": null,
-          "anio": "1979",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222730/7e1f27aa996eb630d2bbe6b87d31352f.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=141",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1979"
-          ]
-        },
-        {
-          "id": 1222731,
-          "lote": "142",
-          "titulo": "142) Disco LP ( Electric Light Orchestra) Xanadu  1980 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Electric Light Orchestra",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 400,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222731/cfaa15ec702c1407e3b7d62568c4dbbe.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=142",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222732,
-          "lote": "143",
-          "titulo": "143) Disco Lp. ( Creedence Clewater Revival) Willy And The Poor Boy De Industria Uruguaya 1980  Con portada de mala calidad.",
-          "descripcion": null,
-          "artista": "Creedence Clewater Revival",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222732/85d809bfcbc3f3bfc2cb77bdd6e515d4.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=143",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222733,
-          "lote": "144",
-          "titulo": "144) Disco Maxi 12  ( Al Hudson & The Soul Partners) You Can Do It  1979 Made in Germany",
-          "descripcion": null,
-          "artista": "Al Hudson & The Soul Partners",
-          "album": null,
-          "sello": null,
-          "anio": "1979",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222733/c40a27ba74afbcedc143f158c152e0cb.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=144",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1979"
-          ]
-        },
-        {
-          "id": 1222734,
-          "lote": "145",
-          "titulo": "145) Disco Maxi 12  ( Geraldine Hunt ) Can't Fake The Feeling) 1980 Made in Germany",
-          "descripcion": null,
-          "artista": "Geraldine Hunt",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222734/c405e7e274443da001bf46722ec55f70.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=145",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222735,
-          "lote": "146",
-          "titulo": "146) Disco LP ( Kool & The Gang) In The Heart  Contiene Joana entre otros  1983 Industria Argentina",
-          "descripcion": null,
-          "artista": "Kool & The Gang",
-          "album": null,
-          "sello": null,
-          "anio": "1983",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222735/caa24739b4f617f405ebfa75bed7d9cd.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=146",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1983"
-          ]
-        },
-        {
-          "id": 1222736,
-          "lote": "147",
-          "titulo": "147) Disco LP ( Cat Stevens) Mona Bone Jakon  Made in Germany",
-          "descripcion": null,
-          "artista": "Cat Stevens",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222736/abc0930da2200b9ebab55c7495a7aefa.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=147",
-          "motivos": [
-            "dice \"LP\""
-          ]
-        },
-        {
-          "id": 1222737,
-          "lote": "148",
-          "titulo": "148) Disco LP ( Billy Joel) Piano Man  Desgaste en Cubierta  1973 Made in USA",
-          "descripcion": null,
-          "artista": "Billy Joel",
-          "album": null,
-          "sello": null,
-          "anio": "1973",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 650,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222737/fe5ca072d30ff98d35194f6b0065655b.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=148",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1973"
-          ]
-        },
-        {
-          "id": 1222738,
-          "lote": "149",
-          "titulo": "149) Disco Triple y Tríptico  Maxi 12  ( Aretha Franklin ) A Deeper Love  Mirar fotografías. Mantiene algo de Desgaste en cubierta  1993 Made in USA",
-          "descripcion": null,
-          "artista": "Aretha Franklin",
-          "album": null,
-          "sello": null,
-          "anio": "1993",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222738/58b46f330df54f3065d0f0da610ccf3e.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=149",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1993"
-          ]
-        },
-        {
-          "id": 1222739,
-          "lote": "150",
-          "titulo": "150) Disco Álbum Doble  ( Earth Wind & Fire ) Gratitude 1975 Made in USA",
-          "descripcion": null,
-          "artista": "Earth Wind & Fire",
-          "album": null,
-          "sello": null,
-          "anio": "1975",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 510,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222739/461074465d96b4a280c32f891193ae2f.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=150",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1975"
-          ]
-        },
-        {
-          "id": 1222740,
-          "lote": "151",
-          "titulo": "151) Disco LP ( John Cougar Mellencamp ) Scare Crew Pequeño faltante de la cubierta trasera  1985 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "John Cougar Mellencamp",
-          "album": null,
-          "sello": null,
-          "anio": "1985",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222740/f2c43ec4cd88e952f7736b81224a38ce.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=151",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1985"
-          ]
-        },
-        {
-          "id": 1222741,
-          "lote": "152",
-          "titulo": "152) Disco Album Doble y Tríptico  ( Steve Wonder's ) The Secret Life Of  Plants. 1979 Made in USA. Alguna mancha de Humedad como muestran las fotografías",
-          "descripcion": null,
-          "artista": "Steve Wonder's",
-          "album": null,
-          "sello": null,
-          "anio": "1979",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222741/d711b1843641285a7d7f94a29a447f40.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=152",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1979"
-          ]
-        },
-        {
-          "id": 1222742,
-          "lote": "153",
-          "titulo": "153) Disco Album Doble  ( Steve Wonder's) The Original Musiquarium. Incluye Master Blaster  Suspertition entre Otros 1972 Industria Argentina",
-          "descripcion": null,
-          "artista": "Steve Wonder's",
-          "album": null,
-          "sello": null,
-          "anio": "1972",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 500,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222742/1cc6d7d384e35251e33f0aa061a9e862.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=153",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1972"
-          ]
-        },
-        {
-          "id": 1222743,
-          "lote": "154",
-          "titulo": "154) Disco LP ( Rod Stewart ) Blondes Have More Fun Incluye ( Da Ya Think Sexy) 1978 Industria Argentina",
-          "descripcion": null,
-          "artista": "Rod Stewart",
-          "album": null,
-          "sello": null,
-          "anio": "1978",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 350,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222743/355526200f5944964cd24aeca7fb73a0.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=154",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1978"
-          ]
-        },
-        {
-          "id": 1222744,
-          "lote": "155",
-          "titulo": "155) Disco LP ( Rod Stewart ) Maggie May  1980 Industria Brasilera",
-          "descripcion": null,
-          "artista": "Rod Stewart",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222744/8dcb2bf53cae9eebcaa61bafefcc2de6.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=155",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222745,
-          "lote": "156",
-          "titulo": "156) Disco LP ( Duran - Duran ) Notorius 1986 Industria Brasilera",
-          "descripcion": null,
-          "artista": null,
-          "album": "Duran ) Notorius 1986 Industria Brasilera",
-          "sello": null,
-          "anio": "1986",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 560,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222745/6c56f0b93febddc0b10fa055bd650139.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=156",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1986"
-          ]
-        },
-        {
-          "id": 1222746,
-          "lote": "157",
-          "titulo": "157) Disco LP ( Phil Collins ) No Jacket Required  Contiene Insertar. 1985 Made in USA",
-          "descripcion": null,
-          "artista": "Phil Collins",
-          "album": null,
-          "sello": null,
-          "anio": "1985",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222746/e237c63ab7b9922c06efb1b2db89f1ce.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=157",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1985"
-          ]
-        },
-        {
-          "id": 1222747,
-          "lote": "158",
-          "titulo": "158) Discos Álbum Doble  ( Sting) Nothing Like The Sun Contiene Insert 1987 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Sting",
-          "album": null,
-          "sello": null,
-          "anio": "1987",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 450,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222747/335cd4af5b0fc4e1f376d329883fb4ed.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=158",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1987"
-          ]
-        },
-        {
-          "id": 1222748,
-          "lote": "159",
-          "titulo": "159) Disco LP ( Mecano ) Entre el Cielo y el Suelo Contiene ( Cruz de Navajas - Me Cuesta Tanto Olvidarte - Hijo de la Luna. Contiene Insert  1986 Made in España",
-          "descripcion": null,
-          "artista": "Mecano",
-          "album": null,
-          "sello": null,
-          "anio": "1986",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 600,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222748/8016eba41f9e4a28c373736811ac6fbe.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=159",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1986"
-          ]
-        },
-        {
-          "id": 1222749,
-          "lote": "160",
-          "titulo": "160) Disco LP ( Os Paralamas Do Sucesso) Selvagem Con Sobre Generico  Contiene Alagados entre Otros 1986 Made in Brasil",
-          "descripcion": null,
-          "artista": "Os Paralamas Do Sucesso",
-          "album": null,
-          "sello": null,
-          "anio": "1986",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222749/779db9638ca3fa128acc6d7b065d31e9.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=160",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1986"
-          ]
-        },
-        {
-          "id": 1222750,
-          "lote": "161",
-          "titulo": "161) Disco LP ( Deep Purple Live In London ) 1982 Industria Argentina",
-          "descripcion": null,
-          "artista": "Deep Purple Live In London",
-          "album": null,
-          "sello": null,
-          "anio": "1982",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 600,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222750/d348587f52eb667dc1e7d4ade6a0e6c1.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=161",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1982"
-          ]
-        },
-        {
-          "id": 1222751,
-          "lote": "162",
-          "titulo": "162) Disco LP ( Deep Purple ) TRAETORMENTAS  1976 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Deep Purple",
-          "album": null,
-          "sello": null,
-          "anio": "1976",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222751/eaa77c2559771a895a0cb7a3135fe9ea.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=162",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1976"
-          ]
-        },
-        {
-          "id": 1222752,
-          "lote": "163",
-          "titulo": "163) Disco LP ( Bruce Springsteen ) Born In The USA  Dancing In The Darck. Glory Day 1984 Industria Brasilera",
-          "descripcion": null,
-          "artista": "Bruce Springsteen",
-          "album": null,
-          "sello": null,
-          "anio": "1984",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 860,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222752/c61d7966c3b1ac1725658ce619bb2025.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=163",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1984"
-          ]
-        },
-        {
-          "id": 1222753,
-          "lote": "164",
-          "titulo": "164) Disco LP ( Led Zeppelin ) Contiene Black Dog. Stairway To Heaven  1972 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Led Zeppelin",
-          "album": null,
-          "sello": null,
-          "anio": "1972",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 400,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222753/9d358023c1c7524739d1485d39827828.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=164",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1972"
-          ]
-        },
-        {
-          "id": 1222754,
-          "lote": "165",
-          "titulo": "165) Disco LP ( Led Zeppelin II ) 1974 Industria Argentina. ( Aclaración) Cubierta con desgaste y para pegar",
-          "descripcion": null,
-          "artista": "Led Zeppelin II",
-          "album": null,
-          "sello": null,
-          "anio": "1974",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 450,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222754/f882c125b5b54734187bbb0c2131f8e5.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=165",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1974"
-          ]
-        },
-        {
-          "id": 1222755,
-          "lote": "166",
-          "titulo": "166) Disco LP ( John Lennon ) The Colection  1982 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "John Lennon",
-          "album": null,
-          "sello": null,
-          "anio": "1982",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 350,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222755/54390ee87bc6a5021904d56c3fd9c1b3.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=166",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1982"
-          ]
-        },
-        {
-          "id": 1222756,
-          "lote": "167",
-          "titulo": "167) Disco LP ( Eric Clapton ) Slowhand 1978 Industria Uruguaya  Y con notables faltas de Ortografía",
-          "descripcion": null,
-          "artista": "Eric Clapton",
-          "album": null,
-          "sello": null,
-          "anio": "1978",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222756/f3b9f2689d4a28f79dec8bdfd5141ce9.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=167",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1978"
-          ]
-        },
-        {
-          "id": 1222757,
-          "lote": "168",
-          "titulo": "168) Disco LP ( Eric Clapton ) The Best 1982 Industria Brasilera",
-          "descripcion": null,
-          "artista": "Eric Clapton",
-          "album": null,
-          "sello": null,
-          "anio": "1982",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 550,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222757/14a787bd3da897973cf26eee9b401dad.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=168",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1982"
-          ]
-        },
-        {
-          "id": 1222758,
-          "lote": "169",
-          "titulo": "169) Disco LP ( Eric Clapton) No Reason to Cry Con Importante tapa de Emergencia  1978 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Eric Clapton",
-          "album": null,
-          "sello": null,
-          "anio": "1978",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222758/b21bf4097c0750e18a188e906d6f4a7b.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=169",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1978"
-          ]
-        },
-        {
-          "id": 1222759,
-          "lote": "170",
-          "titulo": "170) Disco LP ( Roger Hodgson ) Primer Álbum Como Solista. Por Fuera de Supertamp  1984 Industria Argentina",
-          "descripcion": null,
-          "artista": "Roger Hodgson",
-          "album": null,
-          "sello": null,
-          "anio": "1984",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222759/2379dc566d2dde114e50a0cdf83b2bff.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=170",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1984"
-          ]
-        },
-        {
-          "id": 1222760,
-          "lote": "171",
-          "titulo": "171) Disco LP ( Eric Clapton) There's One In Every Crowd) 1976 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Eric Clapton",
-          "album": null,
-          "sello": null,
-          "anio": "1976",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222760/0a4162c99c6d81a17e61191546473199.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=171",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1976"
-          ]
-        },
-        {
-          "id": 1222761,
-          "lote": "172",
-          "titulo": "172) Discos Álbum Doble  ( Supertamp Live ) 1980 Made in USA",
-          "descripcion": null,
-          "artista": "Supertamp Live",
-          "album": null,
-          "sello": null,
-          "anio": "1980",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 500,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222761/977968befb93eb1e8742c855fe67585d.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=172",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1980"
-          ]
-        },
-        {
-          "id": 1222762,
-          "lote": "173",
-          "titulo": "173) Discos Álbum Doble  ( Supertamp Paris ) Desgaste en Cubierta  Industria Brasilera",
-          "descripcion": null,
-          "artista": "Supertamp Paris",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222762/a9adc105b181a69f4e33e6ec077eb2e6.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=173",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        },
-        {
-          "id": 1222763,
-          "lote": "174",
-          "titulo": "174) Disco LP ( Fleetwood Mac ) 1975 Industria Uruguaya",
-          "descripcion": null,
-          "artista": "Fleetwood Mac",
-          "album": null,
-          "sello": null,
-          "anio": "1975",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 450,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222763/5097c555af6444cdefd3950532b366f7.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=174",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1975"
-          ]
-        },
-        {
-          "id": 1222764,
-          "lote": "175",
-          "titulo": "175) Disco LP ( Pink Floyd ) Con Tapa Génerica  El Lado Oscuro de la Luna. 1973 Industria Argentina",
-          "descripcion": null,
-          "artista": "Pink Floyd",
-          "album": null,
-          "sello": null,
-          "anio": "1973",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 550,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222764/c02ad7c3245ee1a92e72200b1c9b804f.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=175",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1973"
-          ]
-        },
-        {
-          "id": 1222765,
-          "lote": "176",
-          "titulo": "176) Disco LP ( Pink Floyd) Obscured By Clouds  1972 Industria Argentina  Detalles en Cubierta",
-          "descripcion": null,
-          "artista": "Pink Floyd",
-          "album": null,
-          "sello": null,
-          "anio": "1972",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 550,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222765/6f25213c84f66098a0fb8aa144fe3124.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=176",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1972"
-          ]
-        },
-        {
-          "id": 1222766,
-          "lote": "177",
-          "titulo": "177) Disco LP ( Pink Floyd) The Final Culto 1983 Industria Italiana  Tiene detalles en Cubierta",
-          "descripcion": null,
-          "artista": "Pink Floyd",
-          "album": null,
-          "sello": null,
-          "anio": "1983",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 400,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222766/2b4efcee0f76c781eebefd46c8ff62f6.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=177",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1983"
-          ]
-        },
-        {
-          "id": 1222767,
-          "lote": "178",
-          "titulo": "178) Disco LP ( Pink Floyd) A Collection Of Great Dance Song. Incluye: MONEY. Wish You Were Here. Another Brick In The Wall entre Otros  Tapa con desgaste  Contiene Insert. 1981 Industria Italiana",
-          "descripcion": null,
-          "artista": "Pink Floyd",
-          "album": null,
-          "sello": null,
-          "anio": "1981",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 600,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222767/fc0e4e8092b554a07159bb5d5d2774ec.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=178",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1981"
-          ]
-        },
-        {
-          "id": 1222768,
-          "lote": "179",
-          "titulo": "179) Disco LP ( QUEEN) News Of The World. Contiene - We Will Rock You. We Are The Champions. Con Insert. 1977 Industria Brasilera",
-          "descripcion": null,
-          "artista": "QUEEN",
-          "album": null,
-          "sello": null,
-          "anio": "1977",
-          "moneda": "$",
-          "base": 200,
-          "oferta": 650,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1222768/25baa8b2dc1ae4f642d7c8bee9b731e6.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8483?lote=179",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1977"
-          ]
-        }
-      ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
-    },
-    {
-      "id": "8554",
-      "nombre": "Últimos Remates del AÑO • Viernes 4 Diciembre •Gran subasta • Antigüedades • Decoración para el Hogar • Lentes • Cuchillos • Termos y Mates • RETIRO Garzón 1609 COLÓN Envíos a domicilio",
-      "empresa": "DVS Negocios Rurales",
-      "departamento": "Montevideo",
-      "lugar": "Corredor Garzón 1609, Montevideo",
-      "fecha": "04/12/2026, 18:55",
-      "fechaISO": "2026-12-04T21:55:00.000Z",
-      "timestamp": 1796421300,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8554",
-      "totalLotes": 151,
-      "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
-    },
-    {
-      "id": "8615",
-      "nombre": "Viernes 19:30hs Giovanni Federigo Remata Sin Base Y Al Mejor Postor: Equipos De Audio Sillas y Reposaras Plegables Cristalería Juegos De Porcelana Olmos Además De Loza Y Porcelana Europea Adornos Y Antigüedades Mantelería Y Ropa De Cama Muebles Antiguos Y De Estilo Cocina Y Heladera Modernas Electrodomésticos Varios Todo Con Informe De Funcionamiento Muebles De Diseño Importados Liquidaciones Comerciales Oll De Barro ¡Y Mucho Mas! ¡IMPERDIBLE!",
-      "empresa": "Remate G. Federico",
-      "departamento": "Montevideo",
-      "lugar": "Arenal Grande 1818 esq La Paz de lu a vi 9:30 a 18hs sa de 9:30 a 13hs, Montevideo",
-      "fecha": "04/12/2026, 19:30",
-      "fechaISO": "2026-12-04T22:30:00.000Z",
-      "timestamp": 1796423400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8615",
-      "totalLotes": 150,
-      "vinilos": [
-        {
-          "id": 1235490,
-          "lote": "38",
-          "titulo": "L 152 A9 - Clásica máquina picadora de carne manual marca Eberle Nº 8 con manija y prensa",
-          "descripcion": "Tradicional máquina manual para picar carne de la reconocida marca Eberle, tamaño número 8. Construida en metal robusto con manija de empuñadura de madera y prensa integrada para sujetar firmemente a la mesada. Se observa completa con su disco perforado frontal, lista para darle uso en la cocina o sumar como pieza decorativa rústica. Medidas: Maquina manual para picar carne.",
-          "artista": null,
-          "album": "Clásica máquina picadora de carne manual marca Eberle Nº 8 con manija y prensa",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235490/a4e90f3c97137439a2bf4a81f7512ad4.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8615?lote=38",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1238706,
-          "lote": "47",
-          "titulo": "L 242 C13 - Simpático lote de adornos, miniaturas en tono cobrizo, destapador caballito de mar y recuerdos",
-          "descripcion": "Variado conjunto de pequeños adornos y recuerdos decorativos para vitrina o escritorio. Incluye un platito con escena folclórica de Chile, una sombrilla recuerdo de Punta del Este, un carrito y baldecito en tono cobrizo, una miniatura de mate con bombilla, un destapador con forma de caballito de mar y una figura de felino. Piezas pintorescas en buen estado general, ideales para coleccionistas de miniaturas o para darle un toque curioso a cualquier rincón. Medidas: lote varios.",
-          "artista": null,
-          "album": "Simpático lote de adornos, miniaturas en tono cobrizo, destapador caballito de m",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1238706/fa5f054aab2a079c4fb778ec5e61a322.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8615?lote=47",
-          "motivos": [
-            "formato \"Artista - Título\" + contexto musical"
-          ]
-        },
-        {
-          "id": 1235510,
-          "lote": "61",
-          "titulo": "L 151 A9 - Práctico lote de cocina: Paellera de aluminio Mariposa N° 26 y tostador de hornalla Ilko (Paellera N° 26, en buen estado)",
-          "descripcion": "Excelente conjunto de utensilios para equipar la cocina de diario. Incluye una paellera o sartén de dos asas marca Mariposa en aluminio puro número 26, que conserva su etiqueta central y luce prácticamente sin uso. La acompaña un clásico disco tostador o difusor de calor para hornalla marca Ilko con mango plástico. Dos piezas muy útiles y rendidoras para llevarse en una sola puja.",
-          "artista": null,
-          "album": "Práctico lote de cocina: Paellera de aluminio Mariposa N° 26 y tostador de horna",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235510/ca7e0dc853354b7a9e27ae349576b1d8.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8615?lote=61",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1235558,
-          "lote": "90",
-          "titulo": "L 154 A9 - Clásica Picadora Eléctrica con Accesorio Corta Verduras Moulinex en Caja (Funciona)",
-          "descripcion": "Práctico conjunto de cocina compuesto por una picadora eléctrica tradicional y su complemento corta verduras marca Moulinex modelo 353. Incluye el cabezal picador con cuchilla, el accesorio rallador con su caja original y dos discos metálicos de corte y rallado. Se encuentra en buen estado general y funcionando, ideal para agilizar las preparaciones diarias en la cocina con la calidad de los electrodomésticos de antes. Medidas: Corta verdura funciona.",
-          "artista": "Funciona",
-          "album": "Clásica Picadora Eléctrica con Accesorio Corta Verduras Moulinex en Caja (Funcio",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235558/1428cb6504ebfaf1a6cf629f75670387.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8615?lote=90",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
-    },
     {
       "id": "8200",
       "nombre": "Gran Remate de Autos-Motos y  Partes Antiguas y de Colección.",
@@ -1680,7 +15,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8200",
       "totalLotes": 254,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8570",
@@ -1695,7 +30,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8570",
       "totalLotes": 476,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8439",
@@ -1710,7 +45,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8439",
       "totalLotes": 52,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8626",
@@ -1723,7 +58,7 @@
       "timestamp": 1796497200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8626",
-      "totalLotes": 179,
+      "totalLotes": 182,
       "vinilos": [
         {
           "id": 1248273,
@@ -1781,7 +116,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8611",
@@ -1794,9 +129,9 @@
       "timestamp": 1796502600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8611",
-      "totalLotes": 134,
+      "totalLotes": 127,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8467",
@@ -1841,7 +176,7 @@
           "anio": "1971",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 350,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235573/924b1f3710e529bf3a608e723c913419.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8467?lote=6",
           "motivos": [
@@ -1879,7 +214,7 @@
           "anio": "1981",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235582/d4b80b82ceb4c6f018c6b179c95c9391.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8467?lote=15",
           "motivos": [
@@ -1898,7 +233,7 @@
           "anio": "1972",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 350,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235610/b9fd1077e63f72f286ec8c8c0bf43a68.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8467?lote=43",
           "motivos": [
@@ -1917,7 +252,7 @@
           "anio": "1959",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235619/f4fa4318b4644200817f7a7d9cb03bf4.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8467?lote=52",
           "motivos": [
@@ -1936,7 +271,7 @@
           "anio": "1977",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235621/15e6c482745aa46722fb7e3577ec1892.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8467?lote=54",
           "motivos": [
@@ -1955,7 +290,7 @@
           "anio": "1969",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 350,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1235622/5e993e7022caf507ae142b70ba35948f.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8467?lote=55",
           "motivos": [
@@ -2040,7 +375,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8581",
@@ -2074,7 +409,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "7448",
@@ -2089,7 +424,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/7448",
       "totalLotes": 268,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8604",
@@ -2152,7 +487,7 @@
           "anio": "1985",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 400,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244697/0ffcd3682f699d5112bd24f79bb0dc03.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=2",
           "motivos": [
@@ -2228,7 +563,7 @@
           "anio": "1985",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244701/aa9696f958198d6a5c144ae3be94ae94.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=6",
           "motivos": [
@@ -2494,7 +829,7 @@
           "anio": "1985",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 350,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244715/56f7b3db2e865577063968cdb48d21a7.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=20",
           "motivos": [
@@ -2551,7 +886,7 @@
           "anio": "1967",
           "moneda": "$",
           "base": 300,
-          "oferta": 900,
+          "oferta": 1000,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244718/495e4af696f85a024ee8da0f00ae0344.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=23",
           "motivos": [
@@ -2570,7 +905,7 @@
           "anio": "1978",
           "moneda": "$",
           "base": 300,
-          "oferta": 900,
+          "oferta": 1000,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244719/f65d32e810cdd77cd3acc57701289287.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=24",
           "motivos": [
@@ -2627,7 +962,7 @@
           "anio": "1973",
           "moneda": "$",
           "base": 300,
-          "oferta": 1000,
+          "oferta": 1050,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244724/384fac79ceb402fca287517e826622fc.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=27",
           "motivos": [
@@ -2646,7 +981,7 @@
           "anio": "1966",
           "moneda": "$",
           "base": 300,
-          "oferta": 750,
+          "oferta": 1000,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244725/cd51f09146d2565b8d908d3d8778422d.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=28",
           "motivos": [
@@ -2684,7 +1019,7 @@
           "anio": "1972",
           "moneda": "$",
           "base": 500,
-          "oferta": 1050,
+          "oferta": 1150,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244727/6ce96dbc0f9d97d2276333012b3262fb.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=30",
           "motivos": [
@@ -2703,7 +1038,7 @@
           "anio": "1966",
           "moneda": "$",
           "base": 300,
-          "oferta": 1000,
+          "oferta": 1050,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244728/3978436148120ecd29ce056f54f491a0.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=31",
           "motivos": [
@@ -2722,7 +1057,7 @@
           "anio": "1968",
           "moneda": "$",
           "base": 300,
-          "oferta": 850,
+          "oferta": 1050,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244729/a73c6b2fa51e2745aa1064d7bc235beb.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=32",
           "motivos": [
@@ -2760,7 +1095,7 @@
           "anio": "1967",
           "moneda": "$",
           "base": 300,
-          "oferta": 2100,
+          "oferta": 2300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244731/3bf565aa34a68d7907c2e7190f47cf82.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=34",
           "motivos": [
@@ -2817,7 +1152,7 @@
           "anio": "1964",
           "moneda": "$",
           "base": 300,
-          "oferta": 700,
+          "oferta": 900,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244734/1ec7828193a99a2d3f81b663faa7acba.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=37",
           "motivos": [
@@ -2874,7 +1209,7 @@
           "anio": "1980",
           "moneda": "$",
           "base": 300,
-          "oferta": 800,
+          "oferta": 1000,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244737/1fb054bf7d80c6fcec1e956048f06256.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=40",
           "motivos": [
@@ -2912,7 +1247,7 @@
           "anio": "1971",
           "moneda": "$",
           "base": 300,
-          "oferta": 1000,
+          "oferta": 1050,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244739/3478bfd448d8714b6271030c614b140e.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=42",
           "motivos": [
@@ -3008,7 +1343,7 @@
           "anio": "1973",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244744/472dd5ab5e9f080fc0455178dbc4d11a.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=47",
           "motivos": [
@@ -3027,7 +1362,7 @@
           "anio": "1966",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 400,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244745/4c0b6d4f5131b51cca36bf7bf3cc2cfe.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=48",
           "motivos": [
@@ -3065,7 +1400,7 @@
           "anio": "1964",
           "moneda": "$",
           "base": 300,
-          "oferta": 400,
+          "oferta": 800,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244747/02d35247a124b980babfb3ff3db509cb.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=50",
           "motivos": [
@@ -3084,7 +1419,7 @@
           "anio": "1974",
           "moneda": "$",
           "base": 500,
-          "oferta": 500,
+          "oferta": 900,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244748/9a8b7ab7c16e8c6599441378c0c99ad5.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=51",
           "motivos": [
@@ -3103,7 +1438,7 @@
           "anio": "1964",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244749/013ea9782775cbe479824af337453c2a.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=52",
           "motivos": [
@@ -3579,7 +1914,7 @@
           "anio": "1971",
           "moneda": "$",
           "base": 300,
-          "oferta": 350,
+          "oferta": 600,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244774/bc9cc3706333db863b481099354cb01e.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=77",
           "motivos": [
@@ -3656,7 +1991,7 @@
           "anio": "1979",
           "moneda": "$",
           "base": 300,
-          "oferta": 450,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244778/a86edf85f712a7aad2696740d4c03b99.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=81",
           "motivos": [
@@ -3675,7 +2010,7 @@
           "anio": "1975",
           "moneda": "$",
           "base": 300,
-          "oferta": 450,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244779/285837f6039f655b51c60da6e24ddd57.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=82",
           "motivos": [
@@ -3846,7 +2181,7 @@
           "anio": "1980",
           "moneda": "$",
           "base": 300,
-          "oferta": 800,
+          "oferta": 900,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244789/9329f1fa1d5d0d145c45a38f77450aab.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=92",
           "motivos": [
@@ -4017,7 +2352,7 @@
           "anio": "1977",
           "moneda": "$",
           "base": 200,
-          "oferta": null,
+          "oferta": 200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244799/3f9521456329ec03896f80f0a4b88098.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=101",
           "motivos": [
@@ -4055,7 +2390,7 @@
           "anio": "2001",
           "moneda": "$",
           "base": 300,
-          "oferta": 350,
+          "oferta": 400,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244801/11999897f0fdcb500ae6ab8456780239.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=103",
           "motivos": [
@@ -4151,7 +2486,7 @@
           "anio": "1985",
           "moneda": "$",
           "base": 300,
-          "oferta": 500,
+          "oferta": 550,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1244806/7ef2779bae85539e3813b0a6d7399ee5.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8604?lote=108",
           "motivos": [
@@ -4295,7 +2630,42 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
+    },
+    {
+      "id": "8594",
+      "nombre": "Gran liquidación de varios,Oleo de Arzadun,",
+      "empresa": "Fernando Nalerio",
+      "departamento": "Montevideo",
+      "lugar": "Barrios Amorin y Paysandu , Montevideo",
+      "fecha": "06/12/2026, 19:30",
+      "fechaISO": "2026-12-06T22:30:00.000Z",
+      "timestamp": 1796596200,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8594",
+      "totalLotes": 149,
+      "vinilos": [
+        {
+          "id": 1242359,
+          "lote": "92",
+          "titulo": "Lote de vinilos y discos de pasta",
+          "descripcion": null,
+          "artista": null,
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 300,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242359/23006cfbe16579bad7ca011d0308d084.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8594?lote=92",
+          "motivos": [
+            "dice \"vinilo\"",
+            "\"discos de pasta\" (78 RPM)"
+          ]
+        }
+      ],
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8589",
@@ -4329,7 +2699,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8484",
@@ -4478,7 +2848,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8603",
@@ -4493,7 +2863,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8603",
       "totalLotes": 252,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8612",
@@ -4581,7 +2951,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8524",
@@ -4594,9 +2964,9 @@
       "timestamp": 1796767200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8524",
-      "totalLotes": 226,
+      "totalLotes": 227,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8498",
@@ -4611,7 +2981,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8498",
       "totalLotes": 100,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8628",
@@ -4645,7 +3015,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8645",
@@ -4658,7 +3028,7 @@
       "timestamp": 1796769000,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8645",
-      "totalLotes": 128,
+      "totalLotes": 129,
       "vinilos": [
         {
           "id": 1250320,
@@ -4679,7 +3049,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8512",
@@ -4692,9 +3062,9 @@
       "timestamp": 1796769000,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8512",
-      "totalLotes": 132,
+      "totalLotes": 133,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8591",
@@ -4707,9 +3077,9 @@
       "timestamp": 1796770800,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8591",
-      "totalLotes": 987,
+      "totalLotes": 994,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8562",
@@ -4743,7 +3113,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8584",
@@ -4833,7 +3203,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "7651",
@@ -7990,7 +6360,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8624",
@@ -8003,9 +6373,9 @@
       "timestamp": 1796853600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8624",
-      "totalLotes": 100,
+      "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8513",
@@ -8057,7 +6427,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "1010",
@@ -8070,9 +6440,24 @@
       "timestamp": 1796940000,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/1010",
-      "totalLotes": 159,
+      "totalLotes": 160,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
+    },
+    {
+      "id": "8528",
+      "nombre": "Subasta de Antigüedades y Coleccionables.  ENVÍOS A TODO EL PAÍS.",
+      "empresa": "Luciana Pesce",
+      "departamento": "San José",
+      "lugar": "Km 29. Ruta 1, San José",
+      "fecha": "10/12/2026, 19:00",
+      "fechaISO": "2026-12-10T22:00:00.000Z",
+      "timestamp": 1796940000,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8528",
+      "totalLotes": 121,
+      "vinilos": [],
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8128",
@@ -8087,7 +6472,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8128",
       "totalLotes": 82,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8607",
@@ -8102,7 +6487,41 @@
       "url": "https://www.remotes.com.uy/participar/remate/8607",
       "totalLotes": 142,
       "vinilos": [],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
+    },
+    {
+      "id": "6988",
+      "nombre": "GRAN REMATE IMPORTANTE COLECCIÓN - EL GRÁFICO",
+      "empresa": "Remates Squadroni",
+      "departamento": "Montevideo",
+      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
+      "fecha": "14/12/2026, 19:00",
+      "fechaISO": "2026-12-14T22:00:00.000Z",
+      "timestamp": 1797285600,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/6988",
+      "totalLotes": 96,
+      "vinilos": [
+        {
+          "id": 998856,
+          "lote": "56",
+          "titulo": "El Gráfico, destacando en su portada una famosa fotografía de Diego Armando Maradona en slip, acompañada por el titular principal \"Este álbum merecía ser tapa\" y la promoción de un coleccionable de fotografías del siglo",
+          "descripcion": null,
+          "artista": "Diego Armando Maradona",
+          "album": "Este álbum merecía ser tapa",
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 100,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/998856/f0d2e520b7547f9b31d2e5442a2a1bcd.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/6988?lote=56",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        }
+      ],
+      "datosDe": "2026-12-05T02:50:17.854Z"
     },
     {
       "id": "8620",
@@ -8208,7 +6627,7 @@
           "anio": null,
           "moneda": "$",
           "base": 100,
-          "oferta": null,
+          "oferta": 100,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250463/f3feb989e377ad53c31b6f679372b657.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=5",
           "motivos": [
@@ -8228,7 +6647,7 @@
           "anio": null,
           "moneda": "$",
           "base": 100,
-          "oferta": 100,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250475/e54c5e0573e21b6ef7ccf4af2d0ae75f.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=6",
           "motivos": [
@@ -8377,7 +6796,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-04T10:35:42.885Z"
+      "datosDe": "2026-12-05T02:50:17.854Z"
     }
   ]
 }
