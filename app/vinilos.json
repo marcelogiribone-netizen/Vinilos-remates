@@ -1,176 +1,7 @@
 {
-  "generado": "2026-12-10T19:20:57.985Z",
+  "generado": "2026-12-11T10:50:08.486Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8673",
-      "nombre": "Rematamos TODO HASTA $500 Variedad de adornos, antigüedades y coleccionables👨🏻‍⚖️ Ya podes dejar tu pre-oferta💰 ENVIAMOS DESDE MALDONADO A TODO EL PAÍS 🇺🇾🚚 Métodos de pago: efectivo - depósito/transferencia - MercadoPago (abonando la comisión que cobra la aplicación)",
-      "empresa": "Ignacio Zinoveev",
-      "departamento": "Maldonado",
-      "lugar": "Av Lussich , Maldonado",
-      "fecha": "10/12/2026, 18:30",
-      "fechaISO": "2026-12-10T21:30:00.000Z",
-      "timestamp": 1796938200,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8673",
-      "totalLotes": 105,
-      "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
-    },
-    {
-      "id": "1010",
-      "nombre": "🔨 ¡GRAN REMATE DE ANTIGÜEDADES, COLECCIONABLES Y ARTÍCULOS VARIOS! 📅 JUEVES 10/12 ⏰ 19 HS 🔸 MÁS DE 150 LOTES ⭐ Destacan: Antigua cortadora de fiambre inglesa CRYPTO, un clásico de almacén en muy buen estado y en funcionamiento. ✨ Carteles antiguos ⭐ Bandejas Christofle de principios del siglo XX 🪙 Cuadros numismáticos de San Marino 📷 Juguetes antiguos🥤 Antiguas botellas de Limol, La Salteña y Salus ⭐ Muebles varios🟢 Porcelanas, tulipas y vidrios de colores 👉 ¡Entrá al catálogo y dejá tu preoferta!",
-      "empresa": "Mesa & Rossell - Remates de calidad",
-      "departamento": "Montevideo",
-      "lugar": "Lancaster e/ Rafael Hortiguera (La esquina de los buenos negocios), Montevideo",
-      "fecha": "10/12/2026, 19:00",
-      "fechaISO": "2026-12-10T22:00:00.000Z",
-      "timestamp": 1796940000,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/1010",
-      "totalLotes": 161,
-      "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
-    },
-    {
-      "id": "8531",
-      "nombre": "Variada liquidación con cientos de libros, adornos, antiguedades, coleccionables, pintura Nacional, libros de arte, cocina, literatura, y gran colección con cientos de propagandas de Hoteles de todo el mundo......",
-      "empresa": "ElEjido",
-      "departamento": "MONTEVIDEO",
-      "lugar": "EJIDO 932, MONTEVIDEO",
-      "fecha": "10/12/2026, 19:30",
-      "fechaISO": "2026-12-10T22:30:00.000Z",
-      "timestamp": 1796941800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8531",
-      "totalLotes": 176,
-      "vinilos": [
-        {
-          "id": 1230702,
-          "lote": "10",
-          "titulo": "2 Vinilos The Beatles y Quico",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1230702/c09b052abc5045d191ebdaa423fbf191.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8531?lote=10",
-          "motivos": [
-            "dice \"vinilo\""
-          ]
-        },
-        {
-          "id": 1230703,
-          "lote": "11",
-          "titulo": "2 Álbumes Casi Completos Mundial 2010 South África y Qatar 2022",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "2010",
-          "moneda": "$",
-          "base": 200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1230703/4f974f11dfd4174dcb69afdae51bf8d0.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8531?lote=11",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 2010"
-          ]
-        },
-        {
-          "id": 1230704,
-          "lote": "12",
-          "titulo": "Selección de Álbumes de Figuritas de Fútbol Casi Completos y Francia 98 Vacío",
-          "descripcion": null,
-          "artista": "Álbumes",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 200,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1230704/cdc72b8b22110376154236cd9d03a78f.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8531?lote=12",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
-    },
-    {
-      "id": "8128",
-      "nombre": "GRAN LIQUIDACION LA REVANCHA DE ATIGUEDADES , NO SE LO PIERDAN , YA PUEDEN DENAR SU PRE OFERTA⏲⏲ ANTIGUEDADES EN MUY BUEN ESTADOS ⏰⏰⏰🔊🔊🔊",
-      "empresa": "Rafael Cardozo",
-      "departamento": "Rivera",
-      "lugar": "Joaquin Suarez 491, Rivera",
-      "fecha": "10/12/2026, 20:00",
-      "fechaISO": "2026-12-10T23:00:00.000Z",
-      "timestamp": 1796943600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8128",
-      "totalLotes": 82,
-      "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
-    },
-    {
-      "id": "8369",
-      "nombre": "JUEVES 20:00Hs GIOVANNI FEDERICO REMATA Sin Base Y Al Mejor Postor Gran Cantidad De MOBILIARIO ANTIGUO RUSTICO Y DE DISEÑO En Roble Y Otras Maderas Nobles Relojes Antiguos De Pared Sombrillas Para Jardin Aparatos De Gimnasia Espejos Alfombras 2 ESTATUAS DE BRONCE FIRMADAS Con Averías Electrodomésticos Casi Nuevos Ropa De Cama Thoallas Y Otros Textiles Sofás Y Sillones Muebles Para Jardin Adornos Antigüedades Loza Y Porcelana BICICLETAS ANTIGUAS Gran Lote De Cabos Y Redes De Barco Muebles Nuevos Con Detalles ¡IMPERDIBLE!",
-      "empresa": "Remate G. Federico",
-      "departamento": "Montevideo",
-      "lugar": "Arenal Grande 1818 esq La Paz de lu a vi 9:30 a 18hs sa de 9:30 a 13hs, Montevideo",
-      "fecha": "10/12/2026, 20:00",
-      "fechaISO": "2026-12-10T23:00:00.000Z",
-      "timestamp": 1796943600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8369",
-      "totalLotes": 160,
-      "vinilos": [
-        {
-          "id": 1242959,
-          "lote": "68",
-          "titulo": "L 308 B9 - Encantadora Arpa Paraguaya Artesanal en Miniatura de Madera con Cuerdas",
-          "descripcion": "Hermosa representación artesanal de un arpa paraguaya confeccionada en madera, con clavijas torneadas, encordado y caja de resonancia con boca inferior. Presenta detalles grabados e inscripción alusiva en la tapa armónica. Una pieza muy simpática y decorativa, ideal para coleccionistas de instrumentos en miniatura o amantes de las artesanías folclóricas. Medidas: Arpa artesanal en miniatura de madera..",
-          "artista": "Madera",
-          "album": "Encantadora Arpa Paraguaya Artesanal en Miniatura de Madera con Cuerdas",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 360,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1242959/b56b94d6c575bf2b27c24e4c642820eb.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8369?lote=68",
-          "motivos": [
-            "formato \"Artista - Título\" + contexto musical"
-          ]
-        },
-        {
-          "id": 1247439,
-          "lote": "135",
-          "titulo": "L 855 - Espectacular combinado vintage Motorola en mueble de madera, funcionando y con lote de discos de época (150 x 41 x 69 cm. Funciona)",
-          "descripcion": "Imponente combinado marca Motorola montado en un clásico mueble bajo de madera lustrada con diseño de época. Cuenta con consola central volcable con sintonizador AM/FM, compartimento derecho con bandeja tocadiscos original y espacio de guardado a la izquierda que incluye varios discos de vinilo. Se encuentra funcionando, siendo una pieza ideal tanto para amantes del audio retro como para lucir en un living con onda vintage. Medidas: 150x41x69) Funciona..",
-          "artista": null,
-          "album": "Espectacular combinado vintage Motorola en mueble de madera, funcionando y con l",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 200,
-          "oferta": 250,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1247439/e10709778db3e1c475f829b99ba090e1.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8369?lote=135",
-          "motivos": [
-            "dice \"vinilo\"",
-            "\"disco de vinilo\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
-    },
     {
       "id": "8607",
       "nombre": "✅ Remate de antiguedades y coleccionables difícil de encontrar!! Destacamos lote de relojes, cajas de madera, vitrolas, encendedores, tinteros, instrumentos antiguos, platos de colgar, bronce, cobre, peltre, cartuchos, varillas de limpieza de escopeta, luminaria, carteles y mucho más!!!",
@@ -184,7 +15,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8607",
       "totalLotes": 143,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8608",
@@ -228,7 +59,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": 150,
+          "oferta": 165,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254704/f3b96f754c91e7addcee034aa9f8899e.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=62",
           "motivos": [
@@ -246,7 +77,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": 150,
+          "oferta": 165,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254705/4afe59c35b382eda5c8a70354a6ec36f.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=63",
           "motivos": [
@@ -282,7 +113,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": 180,
+          "oferta": 195,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254707/4d691ff29e036a9681d06aadcc2a44c9.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=65",
           "motivos": [
@@ -354,7 +185,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": 240,
+          "oferta": 260,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254711/2e16e748636cd2b7abe886d989b3b119.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=69",
           "motivos": [
@@ -380,7 +211,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8675",
@@ -395,7 +226,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8675",
       "totalLotes": 56,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8702",
@@ -429,7 +260,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8021",
@@ -444,7 +275,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8021",
       "totalLotes": 113,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8534",
@@ -459,7 +290,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8534",
       "totalLotes": 126,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "7973",
@@ -493,7 +324,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8498",
@@ -508,7 +339,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8498",
       "totalLotes": 100,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8641",
@@ -560,7 +391,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8595",
@@ -648,7 +479,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8677",
@@ -663,7 +494,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8677",
       "totalLotes": 253,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8482",
@@ -676,9 +507,9 @@
       "timestamp": 1797199200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8482",
-      "totalLotes": 178,
+      "totalLotes": 179,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8642",
@@ -693,7 +524,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8642",
       "totalLotes": 185,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8693",
@@ -708,7 +539,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8693",
       "totalLotes": 160,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8653",
@@ -742,7 +573,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "6988",
@@ -776,7 +607,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8430",
@@ -791,7 +622,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8430",
       "totalLotes": 95,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8620",
@@ -917,7 +748,7 @@
           "anio": null,
           "moneda": "$",
           "base": 100,
-          "oferta": 1000,
+          "oferta": 1050,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250475/e54c5e0573e21b6ef7ccf4af2d0ae75f.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=6",
           "motivos": [
@@ -1086,7 +917,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8528",
@@ -1101,7 +932,22 @@
       "url": "https://www.remotes.com.uy/participar/remate/8528",
       "totalLotes": 122,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
+    },
+    {
+      "id": "8714",
+      "nombre": "¡Se viene una subasta imperdible! Desde Salto, Uruguay, ponemos a consideración lotes cargados de historia, nostalgia y piezas de colección: porcelana francesa Limoges con sello de Bazar Colón, cerámica de autor uruguaya en gres cocido, chapas publicitarias antiguas de calle y Coca-Cola, radios y veladoras con forma de cachila, juguetes de época, latas litografiadas, llaveros conmemorativos, antigüedades, coleccionables y mucho más, con bases accesibles desde $200. Seguí la transmisión en vivo a través de www.remotes.com.uy y participá desde cualquier punto del país, con envíos a todo Uruguay por DAC y Correo. Consultas y contacto al 091 758 771 y en nuestras redes @fmsubastas. ¡No te lo pierdas!",
+      "empresa": "Flores Montaña Subastas",
+      "departamento": "SALTO",
+      "lugar": "SALTO, SALTO",
+      "fecha": "15/12/2026, 20:00",
+      "fechaISO": "2026-12-15T23:00:00.000Z",
+      "timestamp": 1797375600,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8714",
+      "totalLotes": 80,
+      "vinilos": [],
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8508",
@@ -1116,7 +962,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8508",
       "totalLotes": 106,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8668",
@@ -1129,7 +975,7 @@
       "timestamp": 1797460200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8668",
-      "totalLotes": 223,
+      "totalLotes": 298,
       "vinilos": [
         {
           "id": 1258203,
@@ -1742,9 +1588,285 @@
             "formato \"Artista - Título\" + contexto musical",
             "año 1940"
           ]
+        },
+        {
+          "id": 1260287,
+          "lote": "207",
+          "titulo": "Conjunto de figuritas de colección antiguas de fútbol principalmente del álbum Donald goleador.  ​  piezas variadas de época, figuritas de jugadores e ilustraciones (J. Pérez, Rial, Romero, Holdoway, P. Rodríguez, H. Romero, Souto, Carballo, Orlandi,  una figurita circular (Letanu - Boca Juniors). ​Estado: Muy buenas condiciones.",
+          "descripcion": null,
+          "artista": null,
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 150,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260287/a1b891599581e18962b3861fa03e2758.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=207",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        },
+        {
+          "id": 1260290,
+          "lote": "210",
+          "titulo": "15 figuritas circulares y rectangulares de cartón de fútbol del Álbum  Discos y Sellos1963. ​  Quince piezas de cartón  de época con número, nombre y retrato o escudo: circulares (H. Fernández 316, Urbano 250, Danubio DFC 141, Pepe 176, J. C. Fernández 74, Iribarren 330, Guaglianone 130, Delmoro 108, Guerra 262, W. Rodríguez 305, Machado 52, Cortez 85, Ubilla 183) y tres cromos rectangulares con borde dentado (Gil 93 repetido y Pintos 100), con dorsos de cartón liso sin impresión ​Estado: Muy buenas condiciones",
+          "descripcion": null,
+          "artista": null,
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 250,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260290/b4ddacbbf69b0ec691bf4419bbf3cb94.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=210",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        },
+        {
+          "id": 1260291,
+          "lote": "211",
+          "titulo": "211: Conjunto de 16 figuritas circulares y rectangulares de cartón del álbum  Discos y sellos 1963.  ​Dieciséis piezas  de época con número, nombre y retrato o escudo: nueve fichas circulares (H. Fernández 316, Gento 154, G. López 185, Rivero 327, Danubio DFC 141, A. Viera 231, Mengalvio 173, C.A.D. Defensor 139, Rivero 327, Machado 216) y cinco cromos rectangulares con borde dentado (Ravecca 69 repetido, Cazón 178, R. Soria 80, N. Gómez 311, Codina 309, A. Fernández 232), con dorsos de cartón liso sin impresión ​Estado: Muy buenas condiciones.",
+          "descripcion": null,
+          "artista": null,
+          "album": null,
+          "sello": null,
+          "anio": "1963",
+          "moneda": "$",
+          "base": 150,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260291/ca1ffe32f4f61fecd21bd8f7b7333077.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=211",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1963"
+          ]
+        },
+        {
+          "id": 1260296,
+          "lote": "216",
+          "titulo": "Postal/ Tarjeta  \"Álbum Fútbol Londres 66 - N.o 19 L. Marzukiewicz\" (Famosa de Paysandú)  ​ Tarjeta de época con fotografía color en cancha del arquero Ladislao Mazurkiewicz (\"L. MARZUKIEWICZ\" al dorso), identificada como \"ALBUM FUTBOL LONDRES 66 / POR: 50 FIGURITAS LONDRES 66 / N.o 19\" y editada por \"Famosa DE PAYSANDU\" (\"Productos de calidad\") ​Estado: Muy buen estado general.",
+          "descripcion": null,
+          "artista": "Famosa de Paysandú",
+          "album": "Álbum Fútbol Londres 66 - N.o 19 L. Marzukiewicz",
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 150,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260296/7d2e2bc1d9b9a28df634ef19336d4ab5.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=216",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        },
+        {
+          "id": 1262820,
+          "lote": "224",
+          "titulo": "Conjunto de 3 sobres de figuritas cerrados y completos (\"La fibra que nos une\" CMPC/Panini, \"Copa América Centenario USA 2016\" Panini y \"Sticker Álbum Argentina 2011 Copa América\") ​ Tres sobres cerrados y completos de colección: un sobre \"CMPC 100 Años - La fibra que nos une (1920-2020)\" Panini Family (\"Contiene 5 láminas\"), un sobre violeta y dorado \"Copa América Centenario USA 2016\" Panini (\"Contiene 5 stickers\") y un sobre azul \"Sticker Álbum Argentina 2011 Copa América\" (\"Contiene 5 Stickers\") ​Estado: Muy buen estado general, cerrados y completos.",
+          "descripcion": null,
+          "artista": null,
+          "album": "La fibra que nos une",
+          "sello": null,
+          "anio": "2016",
+          "moneda": "$",
+          "base": 200,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262820/a9d24e8b2f1c85547df60da9b678c4db.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=224",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 2016"
+          ]
+        },
+        {
+          "id": 1262821,
+          "lote": "225",
+          "titulo": "Conjunto de 4 sobres de figuritas cerrados y completos (\"Play Messi\", \"Soccerstars Temporada 2023-2024\", \"FIFA Club World Cup 25\" y \"UEFA Champions League 2015\")   Cuatro sobres cerrados y completos de colección: un sobre \"Play Messi Álbum Oficial\" (\"Contiene de 4 a 6 Figuritas Autoadhesivas\"), un sobre \"Soccerstars Álbum Sticker Temporada 2023-2024\", un sobre \"FIFA Club World Cup 25\" (\"Contiene 4 a 6 unidades\") y un sobre azul \"UEFA Champions League 2015\" (\"Precio de venta $5\" / \"Contiene 5 unidades\") ​Estado: Muy buen estado general, cerrados y completos.",
+          "descripcion": null,
+          "artista": null,
+          "album": "Play Messi",
+          "sello": null,
+          "anio": "2023",
+          "moneda": "$",
+          "base": 250,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262821/1159c67ee5b5dc68c192816cb912bd11.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=225",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 2023"
+          ]
+        },
+        {
+          "id": 1262828,
+          "lote": "232",
+          "titulo": "12 figuritas circulares  fútbol uruguayo de época del álbum Baby cracks 1987. ​ Doce figuritas circulares de cartón con retratos en blanco y negro, nombre y club sobre fondo geométrico multicolor de futbolistas del medio uruguayo: Barrios (Nacional, 4 unidades), Peluffo (Progreso), Ostolaza (Nacional), Vilar (Racing), Labandeira (Fénix, 2 unidades), Vargas (Danubio) y Aguiar (Nacional), con dorsos de cartón liso ​Estado:  En buenas condiciones.",
+          "descripcion": null,
+          "artista": "Progreso",
+          "album": null,
+          "sello": null,
+          "anio": "1987",
+          "moneda": "$",
+          "base": 150,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262828/433a6fc41757e3c6c080fccfd8c534ee.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=232",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1987"
+          ]
+        },
+        {
+          "id": 1262851,
+          "lote": "254",
+          "titulo": "Álbum oficial Panini Fútbol Uruguayo Campeonato Apertura 2005 (auspiciado por Solanas de Punta del Este).   Ejemplar en estado impecable, casi completo: tiene pegadas todas las figuritas y escudos del torneo a EXCEPCIÓN LAS FIGURITAS DE PEÑAROL.  En excelente estado.",
+          "descripcion": null,
+          "artista": "Punta",
+          "album": null,
+          "sello": null,
+          "anio": "2005",
+          "moneda": "$",
+          "base": 490,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262851/decc08022ff225713caed3a0f9f867c3.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=254",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 2005"
+          ]
+        },
+        {
+          "id": 1262855,
+          "lote": "258",
+          "titulo": "Conjunto de 30 figuritas antiguas de época del álbum Crackito. Están adheridas sobre una hoja  blanca de soporte ( 20 unidades y 10 al dorso). Incluye figuras históricas del Club Nacional de Football como Atilio Ancheta, Manga, Julio César Morales, Luis Ubiña, Emilio Álvarez, Juan Martín Mujica, Maneiro, Espárrago y el DT Zezé Moreira, entre otros.  Buen estado general acorde a su antigüedad.",
+          "descripcion": null,
+          "artista": "Football",
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 290,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262855/57540c3c84a55c395de9c9c5ae623a91.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=258",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        },
+        {
+          "id": 1262856,
+          "lote": "259",
+          "titulo": "Páginas originales de álbum Los trico y los Peña (circa 1980) correspondientes al Club Nacional de Football  Están completas con sus 23 figuritas pegadas. Incluye la bandera autoadhesiva del club, dos trofeos (Copa Libertadores y Campeonato Uruguayo) y el plantel completo de la época con figuras como Hugo De León, Waldemar Victorino, Rodolfo Rodríguez, Julio César Morales, Juan Carlos Blanco, Eduardo De la Peña y Arsenio Luzardo.  En buenas condiciones.",
+          "descripcion": null,
+          "artista": "Copa Libertadores y Campeonato Uruguayo",
+          "album": null,
+          "sello": null,
+          "anio": "1980",
+          "moneda": "$",
+          "base": 300,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262856/bfbf59a0e7708bc2bc7774164fb77179.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=259",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1980"
+          ]
+        },
+        {
+          "id": 1262863,
+          "lote": "266",
+          "titulo": "Rara Lámina antigua del Club Nacional de Football   \"El Album Millonario de la familia\"  HOMENAJE A NACIONAL GRAN CAMPEON\", ilustrada con fotografía del plantel del Club Nacional de Football.  con reverso liso.  Muy buen estado de conservación.",
+          "descripcion": null,
+          "artista": "Football",
+          "album": "El Album Millonario de la familia",
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 350,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262863/c6eb5ed0b93fa3df68e2c04eeb2c6e42.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=266",
+          "motivos": [
+            "dice \"álbum\""
+          ]
+        },
+        {
+          "id": 1262864,
+          "lote": "267",
+          "titulo": "Rara Lámina  antigua (1943) coleccionables a color del plantel del Club Nacional de Football (época del Quinquenio de Oro).   Corresponde a una lámina del conocido álbum FUTBOLISTICO 1943 promocional de Golosinas \"ANGLAS\" (Calle Dr. Luis P. Lenguas 1560, Montevideo) vinculada a la colección  \"MANUAL FUTBOLISTICO 1943\".  En buenas condiciones.",
+          "descripcion": null,
+          "artista": "Football",
+          "album": "ANGLAS",
+          "sello": null,
+          "anio": "1943",
+          "moneda": "$",
+          "base": 490,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262864/9217cb27e91d3f3a459f183f7e9ee442.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=267",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1943"
+          ]
+        },
+        {
+          "id": 1262866,
+          "lote": "269",
+          "titulo": "Lámina coleccionable  álbum Donald goleador(1953) autógrafiada Emilio Santamaría.    titulada \"CLUB NACIONAL DE FOOT-BALL - CAMPEON COPA MONTEVIDEO 1953\".   intervenida con ilustraciones de personajes clásicos de animación y el logo \"GOLEADOR\". Firmada y dedicada manuscritamente por Santamaría (\"Para Carlos contrario en los colores pero amigo en el deporte con afecto\").  Buen estado general, con leve rotura en el borde inferior.",
+          "descripcion": null,
+          "artista": null,
+          "album": "CLUB NACIONAL DE FOOT-BALL - CAMPEON COPA MONTEVIDEO 1953",
+          "sello": null,
+          "anio": "1953",
+          "moneda": "$",
+          "base": 450,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262866/b8c24f34ed2fc343b5456cfb0e15eee9.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=269",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1953"
+          ]
+        },
+        {
+          "id": 1262867,
+          "lote": "270",
+          "titulo": "Conjunto de 10 figuritas antiguas de época (1953) del álbum \"Donald Goleador\"   correspondientes al Club Nacional de Football. Incluye jugadores individuales (Holdoway, Carballo, Souto, Rial), escenas grupales y de equipo campeón de la Copa Montevideo 1953, y figuritas temáticas con Mickey Mouse y la bandera de C.N. de F. En buenas condiciones.",
+          "descripcion": null,
+          "artista": "Football. Incluye",
+          "album": "Donald Goleador",
+          "sello": null,
+          "anio": "1953",
+          "moneda": "$",
+          "base": 250,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262867/e32f84f8f8de34ac0e0be4cf241432d8.jpeg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=270",
+          "motivos": [
+            "dice \"álbum\"",
+            "año 1953"
+          ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
+    },
+    {
+      "id": "8707",
+      "nombre": "❌IMPERDIBLE GRAN REMATE✳️❌PÚBLICO EN GENERAL Y REVENDEDORES❌✳️   ⛔️BAZAR⛔ TAMBIÉN ▶️JUGUETES ⛔️TECNOLOGIA▶️JUEGOS▶️COLECCIONABLES▶️ROPA ▶️CALZADO▶️DEPORTE  ▶️ACCESORIOS  y MUCHO MÁS!! Miércoles  16/12 a las 20:00 (hasta lote 110) Y Jueves 17//12 a  las 20:00REALIZAMOS ENVÍOS A TODO EL PAIS. CONSULTAS : ▶️099 23 45 11 ▶️099 28 53 90",
+      "empresa": "Remates República",
+      "departamento": "Montevideo",
+      "lugar": "Venezuela 1327 casi Libertador , Montevideo",
+      "fecha": "16/12/2026, 20:00",
+      "fechaISO": "2026-12-16T23:00:00.000Z",
+      "timestamp": 1797462000,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8707",
+      "totalLotes": 217,
+      "vinilos": [],
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8655",
@@ -1827,7 +1949,7 @@
           "anio": null,
           "moneda": "$",
           "base": 50,
-          "oferta": 50,
+          "oferta": 200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254856/c24aa4be65687a15509956342469a3ff.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8655?lote=15",
           "motivos": [
@@ -1893,7 +2015,22 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
+    },
+    {
+      "id": "8552",
+      "nombre": "Variados lotes a Remate, antigüedades, herramientas, bazar, iluminación, mobiliario y más, entra y realiza tu oferta, no dudes en consultar y contactarnos, envíos a todo el país, 098964725, REMATA",
+      "empresa": "Gonzalo Maqueira Sanchez",
+      "departamento": "Rocha",
+      "lugar": "Ruta 15 km 18, Rocha",
+      "fecha": "17/12/2026, 19:00",
+      "fechaISO": "2026-12-17T22:00:00.000Z",
+      "timestamp": 1797544800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8552",
+      "totalLotes": 138,
+      "vinilos": [],
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8228",
@@ -1906,9 +2043,9 @@
       "timestamp": 1797546600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8228",
-      "totalLotes": 262,
+      "totalLotes": 263,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8700",
@@ -1921,7 +2058,7 @@
       "timestamp": 1797627600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8700",
-      "totalLotes": 83,
+      "totalLotes": 175,
       "vinilos": [
         {
           "id": 1261102,
@@ -1999,7 +2136,22 @@
           ]
         }
       ],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
+    },
+    {
+      "id": "8705",
+      "nombre": "ULTIMO REMATE DEL AÑO!!! SIEMPRE CON ARTÍCULOS NUEVOS EN SU MAYORÍA!!!!! ARTÍCULOS DEL HOGAR, DE SUCESIÓN, BAZAR, CRISTALERÍA, ANTIGÜEDADES, MUEBLES CLÁSICOS Y MUCHOS MÁS!!!!!! TAMBIÉN TENEMOS UNA VITRINA REFRIGERADA, ESTANTERÍAS EN EXCELENTE ESTADO, NO TE LO PIERDAS!!!!! BASES MUY BAJAS!!! ESTARÉ AGREGANDO LOTES, REVISALO A DIARIO. Ig @rematadorperujo",
+      "empresa": "Jorge Perujo",
+      "departamento": "Montevideo",
+      "lugar": "Lima 1368/1370, Montevideo",
+      "fecha": "20/12/2026, 11:00",
+      "fechaISO": "2026-12-20T14:00:00.000Z",
+      "timestamp": 1797775200,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8705",
+      "totalLotes": 60,
+      "vinilos": [],
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8696",
@@ -2014,7 +2166,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8696",
       "totalLotes": 2,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     },
     {
       "id": "8680",
@@ -2029,7 +2181,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-10T19:20:57.985Z"
+      "datosDe": "2026-12-11T10:50:08.486Z"
     }
   ]
 }
