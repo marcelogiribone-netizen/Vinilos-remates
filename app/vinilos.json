@@ -1,252 +1,7 @@
 {
-  "generado": "2026-12-11T20:34:19.585Z",
+  "generado": "2026-12-12T10:56:10.651Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8608",
-      "nombre": "Liquidación por sucesión de casa de familia de Trinidad- Flores. ¡¡¡Con orden de vender todo!!! ¡¡¡El mejor postor tiene la obligación de retirar dentro de  las 72 horas finalizado el remate!!! Hacemos envíos a todo el país.",
-      "empresa": "Marcelo García",
-      "departamento": "Flores",
-      "lugar": "Local Puig 266, Flores",
-      "fecha": "11/12/2026, 18:00",
-      "fechaISO": "2026-12-11T21:00:00.000Z",
-      "timestamp": 1797022800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8608",
-      "totalLotes": 143,
-      "vinilos": [
-        {
-          "id": 1254703,
-          "lote": "61",
-          "titulo": "Colección discos vinilo Musica Popular",
-          "descripcion": "Oroginariamente son 10 y falta el disco Numero 9",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254703/cc08a786d1e9e537a2bada26c5b2fc6a.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=61",
-          "motivos": [
-            "dice \"vinilo\""
-          ]
-        },
-        {
-          "id": 1254704,
-          "lote": "62",
-          "titulo": "Lote x 20 discos pasta",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": 165,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254704/f3b96f754c91e7addcee034aa9f8899e.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=62",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254705,
-          "lote": "63",
-          "titulo": "Lote x 20 discos pasta",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": 460,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254705/4afe59c35b382eda5c8a70354a6ec36f.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=63",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254706,
-          "lote": "64",
-          "titulo": "Lote x 20 discos pasta",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": 150,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254706/089f405bc4fba88c96c6334d540b67a2.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=64",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254707,
-          "lote": "65",
-          "titulo": "Lote x 20 discos pasta",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": 340,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254707/4d691ff29e036a9681d06aadcc2a44c9.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=65",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254708,
-          "lote": "66",
-          "titulo": "Lote x 20 discos pasta",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254708/f44ec034770fd6b0c435647cd8f3660f.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=66",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254709,
-          "lote": "67",
-          "titulo": "Lote x 15 discos pasta de tango y boleros",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254709/6ea31fa17717f1091bd9c73eef2b2951.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=67",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254710,
-          "lote": "68",
-          "titulo": "Lote x 15 discos pasta de tango y boleros",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254710/216b9ffa3d68c54294981834164271ca.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=68",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254711,
-          "lote": "69",
-          "titulo": "Lote x 7 discos varios",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 150,
-          "oferta": 340,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254711/2e16e748636cd2b7abe886d989b3b119.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=69",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1254726,
-          "lote": "84",
-          "titulo": "Gran lote de 50 discos de pasta antiguos",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 500,
-          "oferta": 650,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1254726/0f1aa0a68d76a2d658bd811d2cf58308.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8608?lote=84",
-          "motivos": [
-            "\"discos de pasta\" (78 RPM)"
-          ]
-        }
-      ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
-    },
-    {
-      "id": "8702",
-      "nombre": "👩🏻‍💻BUELA REMATA ⚠️ÚLTIMO REMATE MULTIRUBRO DEL AÑO⚠️ 🛻Envíos a todo el país 📦 Embalaje sin costo💰 Plazo para pago 48 horas 🕛 Horario de retiro en sucursal de 8 a 20 hs.",
-      "empresa": "Ana Paula Buela Salato",
-      "departamento": "Montevideo",
-      "lugar": "José Usera 3329, Montevideo",
-      "fecha": "11/12/2026, 19:00",
-      "fechaISO": "2026-12-11T22:00:00.000Z",
-      "timestamp": 1797026400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8702",
-      "totalLotes": 96,
-      "vinilos": [
-        {
-          "id": 1260929,
-          "lote": "75",
-          "titulo": "Cierra Circular de madera con disco.",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 1800,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260929/507df4aa0915b024d24e9ea392623e88.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8702?lote=75",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
-    },
-    {
-      "id": "8021",
-      "nombre": "Coleccionables, Vintage y Adornos",
-      "empresa": "Mage Remates",
-      "departamento": "Montevideo",
-      "lugar": "Jaime Roldos y Pons 4541, Montevideo",
-      "fecha": "11/12/2026, 20:30",
-      "fechaISO": "2026-12-11T23:30:00.000Z",
-      "timestamp": 1797031800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8021",
-      "totalLotes": 113,
-      "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
-    },
     {
       "id": "8534",
       "nombre": "🔨 ¡LLEGA GRUPO AMBROSONI A REMOTES!",
@@ -260,7 +15,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8534",
       "totalLotes": 126,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "7973",
@@ -294,7 +49,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8498",
@@ -309,7 +64,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8498",
       "totalLotes": 100,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8641",
@@ -361,7 +116,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8595",
@@ -374,7 +129,7 @@
       "timestamp": 1797166800,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8595",
-      "totalLotes": 464,
+      "totalLotes": 467,
       "vinilos": [
         {
           "id": 1260447,
@@ -441,7 +196,7 @@
           "anio": null,
           "moneda": "$",
           "base": 1300,
-          "oferta": null,
+          "oferta": 1300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260454/79c5c9528227468fd0a67b83b07515ec.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8595?lote=350",
           "motivos": [
@@ -449,7 +204,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8677",
@@ -464,7 +219,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8677",
       "totalLotes": 253,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8663",
@@ -479,7 +234,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8663",
       "totalLotes": 282,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8482",
@@ -494,7 +249,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8482",
       "totalLotes": 179,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8642",
@@ -509,7 +264,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8642",
       "totalLotes": 185,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8675",
@@ -522,9 +277,9 @@
       "timestamp": 1797199200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8675",
-      "totalLotes": 58,
+      "totalLotes": 60,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8693",
@@ -539,7 +294,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8693",
       "totalLotes": 160,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8653",
@@ -573,7 +328,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "6988",
@@ -607,7 +362,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8430",
@@ -622,7 +377,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8430",
       "totalLotes": 95,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8620",
@@ -917,7 +672,92 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
+    },
+    {
+      "id": "8687",
+      "nombre": "GRAN REMATE MULTIRUBRO, JUGETERÍA, ADORNOS, PIEZAS DE COLECCIÓN Y MÁS",
+      "empresa": "Remates Squadroni",
+      "departamento": "Montevideo",
+      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
+      "fecha": "15/12/2026, 19:00",
+      "fechaISO": "2026-12-15T22:00:00.000Z",
+      "timestamp": 1797372000,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8687",
+      "totalLotes": 131,
+      "vinilos": [],
+      "datosDe": "2026-12-12T10:56:10.651Z"
+    },
+    {
+      "id": "8724",
+      "nombre": "INIGUALABLE remate de antigüedades seleccionadas, carteles esmaltados, faroles, candados, mates, bombillas, cuchillos y muchoooo más... como solo RDV sabe ofrecerte. 2 días seguidos...DÍA 1 Mar 15/12 Lotes 1 al 154 y DÍA 2 Mie 16/12 desde el lote 155 al final",
+      "empresa": "Rincón del Vintage",
+      "departamento": "Montevideo",
+      "lugar": "Av. Rivera 3025 y Llambi, Montevideo",
+      "fecha": "15/12/2026, 19:30",
+      "fechaISO": "2026-12-15T22:30:00.000Z",
+      "timestamp": 1797373800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8724",
+      "totalLotes": 349,
+      "vinilos": [
+        {
+          "id": 1264590,
+          "lote": "172",
+          "titulo": "Descomunal victrola o fonógrafo de pie antiguo BRUNSWICK modelo 10-7, americana, de 1923. A una de las puertitas le falta el tirador y una tirita de la decoración de madera y la tapa tiene un revestimiento de cármica que no es original. Algunas de las patas está un poco floja pero no compromete su estabilidad. Funciona Ok tal como se aprecia en el video. Mide 82x54x54cm. Van 2 discos de regalo \"LA CUMPARSITA\" y \"LOS PATINADORES\". NO SE ENVÍA SOLO RETIRO PRESENCIAL",
+          "descripcion": null,
+          "artista": null,
+          "album": "LA CUMPARSITA",
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 7500,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1264590/ec4fb3412bcc673757ed087e930a9bf1.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8724?lote=172",
+          "motivos": [
+            "dice \"disco\""
+          ]
+        },
+        {
+          "id": 1264591,
+          "lote": "173",
+          "titulo": "Gran lote de discos de pasta diferentes y antiguos, a clasificar. Muchos de ellos son de AGUSTÍN MAGALDI. Algunos pueden presentar roturas, se venden sin probar. Todos son del sello VÍCTOR. Muchos de los protectores no corresponden al disco en el que están. Miden 25cm de diámetro",
+          "descripcion": null,
+          "artista": "AGUSTÍN MAGALDI. Algunos",
+          "album": null,
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 800,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1264591/10939d9ecdf6ae0705f7932ea90909ac.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8724?lote=173",
+          "motivos": [
+            "\"discos de pasta\" (78 RPM)"
+          ]
+        },
+        {
+          "id": 1264592,
+          "lote": "174",
+          "titulo": "Gran lote de discos de pasta diferentes y antiguos, a clasificar. Muchos de ellos son de AGUSTÍN MAGALDI. Algunos pueden presentar roturas, se venden sin probar. Se incluyen discos de varios sellos diferentes: BRUNSWICK, RCA VÍCTOR, DECCA, ANTAR, ODEON, SONDOR y 1 álbum con opciones variadas. Muchos de los protectores no corresponden al disco en el que están. Miden 25cm de diámetro",
+          "descripcion": null,
+          "artista": "AGUSTÍN MAGALDI. Algunos",
+          "album": null,
+          "sello": "RCA",
+          "anio": null,
+          "moneda": "$",
+          "base": 800,
+          "oferta": null,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1264592/d96853a85e1868d08de4aaa588f0e8a2.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8724?lote=174",
+          "motivos": [
+            "\"discos de pasta\" (78 RPM)"
+          ]
+        }
+      ],
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8528",
@@ -932,7 +772,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8528",
       "totalLotes": 122,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8714",
@@ -947,7 +787,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8714",
       "totalLotes": 80,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8508",
@@ -962,7 +802,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8508",
       "totalLotes": 106,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8668",
@@ -1851,7 +1691,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8707",
@@ -1866,7 +1706,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8707",
       "totalLotes": 217,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8655",
@@ -2015,7 +1855,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8552",
@@ -2030,7 +1870,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8552",
       "totalLotes": 138,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8228",
@@ -2045,11 +1885,11 @@
       "url": "https://www.remotes.com.uy/participar/remate/8228",
       "totalLotes": 264,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8700",
-      "nombre": "Adelanto de: Liquidación total de muebles, antigüedades, y mucho más de fina casa ubicada en bulevar Artigas. Excelentes piezas antiguas y de colección. Seguimos subiendo lotes hasta terminar, faltan muebles y luminarias. Un remate para no perdérselo, ¡envíos rápidos y seguros a todo el país! (Muebles no se envían, solo retiro)",
+      "nombre": "Liquidación total de muebles, antigüedades, y mucho más de fina casa ubicada en bulevar Artigas. Excelentes piezas antiguas y de colección. Un remate para no perdérselo, ¡envíos rápidos y seguros a todo el país! (Muebles no se envían, solo retiro)",
       "empresa": "C. Ferraro",
       "departamento": "Montevideo",
       "lugar": "Hermogenes Álvarez 3208, esq bulevar Artigas , Montevideo",
@@ -2058,7 +1898,7 @@
       "timestamp": 1797627600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8700",
-      "totalLotes": 209,
+      "totalLotes": 241,
       "vinilos": [
         {
           "id": 1261102,
@@ -2136,14 +1976,14 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8712",
       "nombre": "⚜️⚜️⚜️ ¡GRAN REMATE EN POCITOS! SOLO CARTERAS Y LENTES– COMPRADAS EN NUEVA YORK, EUROPA Y OTROS ✅ LENTES ORIGINALES DE MARCA VERSACE, GIORGIO ARMANI, ROBERTO CAVALLI, DOLCE & GABBANA, RALPH LAUREN, CALVIN KLEIN Y JULBO ✅ CARTERAS DE FIESTA, CLUTCHES, MINAUDIÈRES, BAGUETTES, SOBRES, CARTERAS DE HOMBRO Y NECESERES NUEVOS ✅ ESTILOS VINTAGE, RETRO GLAM AÑOS 80, BOHOS Y ESTILO ROMÁNTICO CON PROFUSOS BORDADOS ARTESANALES, ✅ MARCAS: BETSEY JOHNSON, SASHA NEW YORK, ADRIENNE VITTADINI, MAX MAYER, SPIGA 31, GRAFFITI PARIS Y LAURA ASHLEY✅ COLECCIÓN PERSONAL: ARTÍCULOS SIN USO O EN EXCELENTE ESTADO ✅ ENVÍO A TODO EL PAÍS ✅ ¡PARTICIPA Y DEJA TU PRE-OFERTA AHORA!",
       "empresa": "LOS ROBLES",
       "departamento": "Montevideo",
-      "lugar": "Francisco Muñoz 3040, Montevideo",
+      "lugar": "Avenida Brasil 2678, Montevideo",
       "fecha": "18/12/2026, 20:00",
       "fechaISO": "2026-12-18T23:00:00.000Z",
       "timestamp": 1797634800,
@@ -2206,7 +2046,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8705",
@@ -2221,7 +2061,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8705",
       "totalLotes": 60,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8696",
@@ -2236,7 +2076,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8696",
       "totalLotes": 2,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     },
     {
       "id": "8680",
@@ -2251,7 +2091,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-11T20:34:19.585Z"
+      "datosDe": "2026-12-12T10:56:10.651Z"
     }
   ]
 }
