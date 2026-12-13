@@ -1,125 +1,7 @@
 {
-  "generado": "2026-12-13T09:01:29.858Z",
+  "generado": "2026-12-13T18:54:03.301Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8595",
-      "nombre": "HOY GRAN REMATE DE CAMPO Y ANTIGÜEDADES EN PAYSANDÚ",
-      "empresa": "Nelson Javier Jolochin Solan",
-      "departamento": "Paysandu",
-      "lugar": "Wilson Ferreira Aldunate 1670, Paysandu",
-      "fecha": "13/12/2026, 10:00",
-      "fechaISO": "2026-12-13T13:00:00.000Z",
-      "timestamp": 1797166800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8595",
-      "totalLotes": 469,
-      "vinilos": [
-        {
-          "id": 1260447,
-          "lote": "343",
-          "titulo": "C Molino de granos manual alemán",
-          "descripcion": "Antiguo molino de hierro fundido con tolva, manivela de mango de madera, discos de molienda y prensa para fijar a mesa. Marcado Germany. Largo total: 40 cm.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 1000,
-          "oferta": 1000,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260447/7119abb53f975935c662896833454ece.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8595?lote=343",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1260451,
-          "lote": "347",
-          "titulo": "C Máquina de picar carne Alexanderwerk Nº 10",
-          "descripcion": "Picadora manual Alexanderwerk Nº 10 de hierro fundido, con disco perforado, manivela y prensa de fijación. Altura total: 30 cm.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 750,
-          "oferta": 750,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260451/ca8da7077007898c71344bd73327ac7d.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8595?lote=347",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1260453,
-          "lote": "349",
-          "titulo": "C Máquina de picar carne Alexanderwerk Nº 10",
-          "descripcion": "Picadora manual Alexanderwerk Nº 10 de hierro fundido, con disco perforado, manivela de mango rojo y prensa de mesa. Altura total: 30 cm.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 750,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260453/4b3f30d249c0479116ebd3f5375f07da.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8595?lote=349",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1260454,
-          "lote": "350",
-          "titulo": "C Molino de granos manual aleman sellado impecable estado",
-          "descripcion": "Antiguo molino de hierro fundido con tolva acampanada, sistema de discos, regulación por tornillo, manivela y prensa de fijación a mesa. Altura total: 36 cm.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 1300,
-          "oferta": 1500,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260454/79c5c9528227468fd0a67b83b07515ec.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8595?lote=350",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
-    },
-    {
-      "id": "8677",
-      "nombre": "REMATE POR VENTA DE PROPIEDAD EN PARQUE DEL PLATA, ONLINE Y PRESENCIAL, JUEGOS DE DORMITORIO FRANCÉS, JUEGO DE COMEDOR DE MADERA DURA, CRISTALERO, CUCHETAS, JUEGO DE JARDIN EN HIERRO, TABLA STAND UP, CAMA ELÁSTICA , COLECCIÓN DE JARRAS SEMANA DE LA CERVEZA, BOTELLAS COLECCIONABLES, SOMBRERO LONDON PARIS, PIEZA DE CUARZO LIMON ,HERRAMIENTAS, UTENSILIOS  DE COCINA Y MUCHO MUCHO MÁS.",
-      "empresa": "Remate Ferreira",
-      "departamento": "Canelones",
-      "lugar": "AV. MARIO FERREIRA Y CALLE 12 , Canelones",
-      "fecha": "13/12/2026, 11:00",
-      "fechaISO": "2026-12-13T14:00:00.000Z",
-      "timestamp": 1797170400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8677",
-      "totalLotes": 259,
-      "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
-    },
-    {
-      "id": "8663",
-      "nombre": "REMATAZO!!! Remates Nenhof, antigüedades, coleccionismo, bazar, adornos y más.",
-      "empresa": "Nenhof",
-      "departamento": "Montevideo",
-      "lugar": "Gregorio Suárez 2772, Montevideo",
-      "fecha": "13/12/2026, 13:00",
-      "fechaISO": "2026-12-13T16:00:00.000Z",
-      "timestamp": 1797177600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8663",
-      "totalLotes": 284,
-      "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
-    },
     {
       "id": "8482",
       "nombre": "Gran remate de Platería Criolla y antigüedades. Ya Podes dejar tu Pre Oferta",
@@ -133,7 +15,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8482",
       "totalLotes": 179,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8642",
@@ -148,7 +30,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8642",
       "totalLotes": 185,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8693",
@@ -163,7 +45,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8693",
       "totalLotes": 160,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8653",
@@ -207,7 +89,7 @@
           "anio": "1971",
           "moneda": "$",
           "base": 800,
-          "oferta": 800,
+          "oferta": 950,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265888/1b59b53474f0e09835e29531846fafb6.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8653?lote=179",
           "motivos": [
@@ -216,7 +98,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "6988",
@@ -250,7 +132,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8675",
@@ -265,7 +147,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8675",
       "totalLotes": 66,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8430",
@@ -280,7 +162,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8430",
       "totalLotes": 95,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8620",
@@ -406,7 +288,7 @@
           "anio": null,
           "moneda": "$",
           "base": 100,
-          "oferta": 1150,
+          "oferta": 1200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250475/e54c5e0573e21b6ef7ccf4af2d0ae75f.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=6",
           "motivos": [
@@ -575,7 +457,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8687",
@@ -590,7 +472,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8687",
       "totalLotes": 131,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8724",
@@ -603,7 +485,7 @@
       "timestamp": 1797373800,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8724",
-      "totalLotes": 349,
+      "totalLotes": 350,
       "vinilos": [
         {
           "id": 1264590,
@@ -660,7 +542,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8528",
@@ -675,7 +557,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8528",
       "totalLotes": 122,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8714",
@@ -690,7 +572,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8714",
       "totalLotes": 118,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8508",
@@ -705,7 +587,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8508",
       "totalLotes": 106,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8731",
@@ -718,9 +600,9 @@
       "timestamp": 1797458400,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8731",
-      "totalLotes": 73,
+      "totalLotes": 95,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8668",
@@ -784,7 +666,7 @@
           "anio": "1958",
           "moneda": "$",
           "base": 1500,
-          "oferta": 1550,
+          "oferta": 1500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258205/5ddb883f82f21ce27f2141844b3ad4ce.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=3",
           "motivos": [
@@ -803,7 +685,7 @@
           "anio": "2008",
           "moneda": "$",
           "base": 1500,
-          "oferta": 1550,
+          "oferta": 1500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258206/84847c3f1ea9b833fb103e890da7b41c.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=4",
           "motivos": [
@@ -1097,7 +979,7 @@
           "anio": null,
           "moneda": "$",
           "base": 120,
-          "oferta": null,
+          "oferta": 120,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260189/68efd3c39bda1e6d99d1603d5787364f.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=109",
           "motivos": [
@@ -1321,7 +1203,7 @@
           "anio": null,
           "moneda": "$",
           "base": 790,
-          "oferta": null,
+          "oferta": 790,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260254/fb4b555f1f6102eba49b8aba3e71bb29.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=174",
           "motivos": [
@@ -1704,7 +1586,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8707",
@@ -1719,7 +1601,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8707",
       "totalLotes": 217,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8655",
@@ -1868,7 +1750,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8552",
@@ -1883,7 +1765,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8552",
       "totalLotes": 138,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8228",
@@ -1896,9 +1778,9 @@
       "timestamp": 1797546600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8228",
-      "totalLotes": 274,
+      "totalLotes": 286,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8700",
@@ -1911,7 +1793,7 @@
       "timestamp": 1797627600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8700",
-      "totalLotes": 276,
+      "totalLotes": 277,
       "vinilos": [
         {
           "id": 1261102,
@@ -1989,11 +1871,11 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8712",
-      "nombre": "⚜️⚜️⚜️ ¡GRAN REMATE EN POCITOS! SOLO CARTERAS Y LENTES– COMPRADAS EN NUEVA YORK, EUROPA Y OTROS ✅ LENTES ORIGINALES DE MARCA VERSACE, GIORGIO ARMANI, ROBERTO CAVALLI, DOLCE & GABBANA, RALPH LAUREN, CALVIN KLEIN Y JULBO ✅ CARTERAS DE FIESTA, CLUTCHES, MINAUDIÈRES, BAGUETTES, SOBRES, CARTERAS DE HOMBRO Y NECESERES NUEVOS ✅ ESTILOS VINTAGE, RETRO GLAM AÑOS 80, BOHOS Y ESTILO ROMÁNTICO CON PROFUSOS BORDADOS ARTESANALES, ✅ MARCAS: BETSEY JOHNSON, SASHA NEW YORK, ADRIENNE VITTADINI, MAX MAYER, SPIGA 31, GRAFFITI PARIS Y LAURA ASHLEY✅ COLECCIÓN PERSONAL: ARTÍCULOS SIN USO O EN EXCELENTE ESTADO ✅ ENVÍO A TODO EL PAÍS ✅ ¡PARTICIPA Y DEJA TU PRE-OFERTA AHORA!",
+      "nombre": "⚜️⚜️⚜️ ¡GRAN REMATE EN POCITOS! CARTERAS Y LENTES– COMPRADAS EN NUEVA YORK, EUROPA Y OTROS ✅ LENTES ORIGINALES DE MARCA VERSACE, GIORGIO ARMANI, ROBERTO CAVALLI, DOLCE & GABBANA, RALPH LAUREN, CALVIN KLEIN Y JULBO ✅ CARTERAS DE FIESTA, CLUTCHES, MINAUDIÈRES, BAGUETTES, SOBRES, CARTERAS DE HOMBRO Y NECESERES NUEVOS ✅ ESTILOS VINTAGE, RETRO GLAM AÑOS 80, BOHOS Y ESTILO ROMÁNTICO CON PROFUSOS BORDADOS ARTESANALES, ✅ MARCAS: BETSEY JOHNSON, SASHA NEW YORK, ADRIENNE VITTADINI, MAX MAYER, SPIGA 31, GRAFFITI PARIS Y LAURA ASHLEY✅ COLECCIÓN PERSONAL: ARTÍCULOS SIN USO O EN EXCELENTE ESTADO ✅ ENVÍO A TODO EL PAÍS ✅ ¡PARTICIPA Y DEJA TU PRE-OFERTA AHORA!",
       "empresa": "LOS ROBLES",
       "departamento": "Montevideo",
       "lugar": "Avenida Brasil 2678, Montevideo",
@@ -2007,8 +1889,8 @@
         {
           "id": 1262440,
           "lote": "37",
-          "titulo": "Lentes de sol Calvin Klein Made in Italy armazón carey. Modelo 622S",
-          "descripcion": "Lentes de sol originales Calvin Klein, Made in Italy, Modelo 622S, color 060.  Usados, en buen estado. Armazón envolvente en acetato carey oscuro, cristales marrones y patillas con alma metálica y logo plateado. Medidas: 66-18-130.",
+          "titulo": "Lentes de sol Calvin Klein Made in Italy armazón carey. Modelo 622S. IMPECABLE",
+          "descripcion": "Lentes de sol originales Calvin Klein, Made in Italy, Modelo 622S, color 060.  Usados, en impecable estado (cristales sin rayas). Armazón envolvente en acetato carey oscuro, cristales marrones y patillas con alma metálica y logo plateado. Medidas: 66-18-130.",
           "artista": null,
           "album": null,
           "sello": null,
@@ -2025,14 +1907,14 @@
         {
           "id": 1262441,
           "lote": "38",
-          "titulo": "Lentes de sol Roberto Cavalli Made in Italy Montura blanca con aplique dorado. Modelo Penelope 395S.",
-          "descripcion": "Lentes de sol originales Roberto Cavalli, Made in Italy, modelo Penelope 395S, color 483. Usados, en buen estado, incluye estuche no original. Armazón oversize en acetato blanco marfil con relieve monograma en patillas, cristales degradados en tono ámbar y aplique lateral metálico dorado con serpiente entrelazada y logo RC. Medidas de fábrica: 63-16-120.",
+          "titulo": "Lentes de sol Roberto Cavalli Made in Italy Montura blanca con aplique dorado. Modelo Penelope 395S IMPECABLE",
+          "descripcion": "Lentes de sol originales Roberto Cavalli, Made in Italy, modelo Penelope 395S, color 483. Usados, en impecable estado (cristales sin rayas), incluye estuche no original. Armazón oversize en acetato blanco marfil con relieve monograma en patillas, cristales degradados en tono ámbar y aplique lateral metálico dorado con serpiente entrelazada y logo RC. Medidas de fábrica: 63-16-120.",
           "artista": null,
           "album": null,
           "sello": null,
           "anio": null,
           "moneda": "$",
-          "base": 1100,
+          "base": 1200,
           "oferta": null,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262441/ff02aeb077e99a07c0f6439b9c82460b.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8712?lote=38",
@@ -2043,8 +1925,8 @@
         {
           "id": 1262442,
           "lote": "39",
-          "titulo": "Lentes de sol Attitude Montura animal print con aplique plateado. Modelo JP5013.",
-          "descripcion": "Lentes de sol Attitude, modelo JP5013. Usados, en buen estado. Incluye estuche (no es el original). Armazón envolvente curvo en acetato con estampado animal print en tonos crema, beige y negro, cristales marrones y aplique lateral plateado.",
+          "titulo": "Lentes de sol Attitude Montura animal print con aplique plateado. Modelo JP5013 IMPECABLE",
+          "descripcion": "Lentes de sol Attitude, modelo JP5013. Usados, en impecable estado (cristales sin rayas). Incluye estuche (no es el original). Armazón envolvente curvo en acetato con estampado animal print en tonos crema, beige y negro, cristales marrones y aplique lateral plateado.",
           "artista": null,
           "album": null,
           "sello": null,
@@ -2059,7 +1941,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8705",
@@ -2072,9 +1954,9 @@
       "timestamp": 1797775200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8705",
-      "totalLotes": 71,
+      "totalLotes": 73,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8696",
@@ -2089,7 +1971,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8696",
       "totalLotes": 2,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     },
     {
       "id": "8680",
@@ -2104,7 +1986,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-13T09:01:29.858Z"
+      "datosDe": "2026-12-13T18:54:03.301Z"
     }
   ]
 }
