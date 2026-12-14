@@ -1,22 +1,7 @@
 {
-  "generado": "2026-12-14T09:26:27.842Z",
+  "generado": "2026-12-14T20:31:42.925Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8693",
-      "nombre": "Invitamos al remate de ropa toda nueva sin uso de dama y niña.",
-      "empresa": "Mauro Machin",
-      "departamento": "Canelones",
-      "lugar": "General Artigas S/N, Canelones",
-      "fecha": "14/12/2026, 16:00",
-      "fechaISO": "2026-12-14T19:00:00.000Z",
-      "timestamp": 1797274800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8693",
-      "totalLotes": 160,
-      "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
-    },
     {
       "id": "8653",
       "nombre": "190 LOTES! ÚLTIMO GRAN REMATE DEL AÑO - ANTIGUEDADES, COLECCIONABLES, DOCUMENTOS Y MUCHO MÁS!",
@@ -28,7 +13,7 @@
       "timestamp": 1797282000,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8653",
-      "totalLotes": 184,
+      "totalLotes": 185,
       "vinilos": [
         {
           "id": 1255558,
@@ -41,7 +26,7 @@
           "anio": null,
           "moneda": "$",
           "base": 400,
-          "oferta": null,
+          "oferta": 400,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1255558/c1b2c4d83fb1f4f375f6c2710f83eaef.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8653?lote=45",
           "motivos": [
@@ -68,7 +53,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "6988",
@@ -102,7 +87,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8675",
@@ -117,7 +102,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8675",
       "totalLotes": 89,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8430",
@@ -132,7 +117,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8430",
       "totalLotes": 95,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8620",
@@ -258,7 +243,7 @@
           "anio": null,
           "moneda": "$",
           "base": 100,
-          "oferta": 1250,
+          "oferta": 1600,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250475/e54c5e0573e21b6ef7ccf4af2d0ae75f.jpg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=6",
           "motivos": [
@@ -427,7 +412,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8687",
@@ -442,7 +427,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8687",
       "totalLotes": 131,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8724",
@@ -512,22 +497,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
-    },
-    {
-      "id": "8528",
-      "nombre": "Subasta de Antigüedades y Coleccionables. Se destaca: hermoso manton hungaro bordado Matyó, Muy antiguo textil del siglo XIX (Otomano),  utensilios de cocina esmaltados, matrículas,  jarras , plato del Hotel Argentino de Piriápolis y más.  ENVÍOS A TODO EL PAÍS.",
-      "empresa": "Luciana Pesce",
-      "departamento": "San José",
-      "lugar": "Km 29. Ruta 1, San José",
-      "fecha": "15/12/2026, 20:00",
-      "fechaISO": "2026-12-15T23:00:00.000Z",
-      "timestamp": 1797375600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8528",
-      "totalLotes": 122,
-      "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8714",
@@ -540,9 +510,9 @@
       "timestamp": 1797375600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8714",
-      "totalLotes": 118,
+      "totalLotes": 117,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8710",
@@ -557,7 +527,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8710",
       "totalLotes": 112,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8508",
@@ -570,9 +540,9 @@
       "timestamp": 1797454800,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8508",
-      "totalLotes": 106,
+      "totalLotes": 100,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8731",
@@ -587,7 +557,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8731",
       "totalLotes": 95,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8526",
@@ -602,7 +572,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8526",
       "totalLotes": 190,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8668",
@@ -761,7 +731,7 @@
           "anio": "1950",
           "moneda": "$",
           "base": 250,
-          "oferta": null,
+          "oferta": 250,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260134/7268fdeaf3d1a3017e64bc0afe2e3535.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=52",
           "motivos": [
@@ -817,7 +787,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": 150,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260157/e26b0ca7fa2caf739015c310201acb83.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=77",
           "motivos": [
@@ -1221,7 +1191,7 @@
           "anio": "1940",
           "moneda": "$",
           "base": 450,
-          "oferta": 1300,
+          "oferta": 1600,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260269/05136e7d3da7a64f3dbace62d8fc98dd.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=189",
           "motivos": [
@@ -1539,7 +1509,7 @@
           "anio": "2007",
           "moneda": "$",
           "base": 750,
-          "oferta": null,
+          "oferta": 750,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262889/95f36ffc7bf5a09a0d0d63e12930cecc.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=292",
           "motivos": [
@@ -1586,7 +1556,22 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
+    },
+    {
+      "id": "8730",
+      "nombre": "Excepcional remate de Coleccionables, Juguetes antiguos, Repuestos de cachila, calefones, mobiliario y mas",
+      "empresa": "Fernando Nalerio",
+      "departamento": "Montevideo",
+      "lugar": "Barrios Amorin y Paysandu , Montevideo",
+      "fecha": "16/12/2026, 19:30",
+      "fechaISO": "2026-12-16T22:30:00.000Z",
+      "timestamp": 1797460200,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8730",
+      "totalLotes": 154,
+      "vinilos": [],
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8707",
@@ -1601,7 +1586,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8707",
       "totalLotes": 217,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8655",
@@ -1750,7 +1735,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8552",
@@ -1765,7 +1750,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8552",
       "totalLotes": 138,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8228",
@@ -1780,7 +1765,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8228",
       "totalLotes": 286,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8709",
@@ -1795,11 +1780,26 @@
       "url": "https://www.remotes.com.uy/participar/remate/8709",
       "totalLotes": 93,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
+    },
+    {
+      "id": "8528",
+      "nombre": "Subasta de Antigüedades y Coleccionables. Se destaca: hermoso manton hungaro bordado Matyó, Muy antiguo textil del siglo XIX (Otomano),  utensilios de cocina esmaltados, matrículas,  jarras , plato del Hotel Argentino de Piriápolis y más.  ENVÍOS A TODO EL PAÍS.",
+      "empresa": "Luciana Pesce",
+      "departamento": "San José",
+      "lugar": "Km 29. Ruta 1, San José",
+      "fecha": "17/12/2026, 20:00",
+      "fechaISO": "2026-12-17T23:00:00.000Z",
+      "timestamp": 1797548400,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8528",
+      "totalLotes": 122,
+      "vinilos": [],
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8700",
-      "nombre": "🏛️ ¡GRAN LIQUIDACIÓN TOTAL EN BULEVAR ARTIGAS!",
+      "nombre": "¡GRAN REMATE!",
       "empresa": "C. Ferraro",
       "departamento": "Montevideo",
       "lugar": "Hermogenes Álvarez 3208, esq bulevar Artigas , Montevideo",
@@ -1886,7 +1886,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8712",
@@ -1956,327 +1956,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
-    },
-    {
-      "id": "8695",
-      "nombre": "(Vinilos y Selección de Turf) Incl:Los Iracundos, Zitarrosa, Gardel, Julio Sosa, Piazzola, Edmundo Rivero, Juan D'Arienzo, Los Olimareños, etc. etc.",
-      "empresa": "Horacio Sebastián González Rodríguez",
-      "departamento": "Montevideo",
-      "lugar": "La Blanqueada, Montevideo",
-      "fecha": "19/12/2026, 19:00",
-      "fechaISO": "2026-12-19T22:00:00.000Z",
-      "timestamp": 1797717600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8695",
-      "totalLotes": 100,
-      "vinilos": [
-        {
-          "id": 1265244,
-          "lote": "10",
-          "titulo": "CARLOS GARDEL – 16 GRANDES EXITOS CARLOS GARDEL ED.2026, NUEVO, CERRADO – INCLUYE: EL DIA Q ME QUIERAS, MI BS.AS QUERIDO, POR 1 CABEZA",
-          "descripcion": null,
-          "artista": "CARLOS GARDEL",
-          "album": "16 GRANDES EXITOS CARLOS GARDEL ED",
-          "sello": null,
-          "anio": "2026",
-          "moneda": "$",
-          "base": 1200,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265244/e93db2ff23e410acaf4a5653ca9a7545.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=10",
-          "motivos": [
-            "formato \"Artista - Título\" + contexto musical",
-            "año 2026"
-          ]
-        },
-        {
-          "id": 1265256,
-          "lote": "22",
-          "titulo": "DOBLE CD - GARDEL 50 GRANDES EXITOS CARLOS GARDEL – RGS 2011 EXCELENTE COMPILACION CON LO MEJOR DEL MAXIMO EXPONENTE TANGUERO",
-          "descripcion": null,
-          "artista": "DOBLE CD",
-          "album": "GARDEL 50 GRANDES EXITOS CARLOS GARDEL – RGS 2011 EXCELENTE COMPILACION CON LO M",
-          "sello": null,
-          "anio": "2011",
-          "moneda": "$",
-          "base": 500,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265256/7758e5fe9982ad33c47eab22d604adda.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=22",
-          "motivos": [
-            "formato \"Artista - Título\" + contexto musical",
-            "año 2011"
-          ]
-        },
-        {
-          "id": 1265258,
-          "lote": "24",
-          "titulo": "CD – EN VIVO EN EL COLON 2010 ORQ.TANGO CIUDAD DE BS.AIRES 15 GRANDES EXITOS, INCLUYE: LIBERTANGO, AZABACHE, LA CUMPARSITA, EL DIA QUE ME QUIERAS",
-          "descripcion": null,
-          "artista": null,
-          "album": "EN VIVO EN EL COLON 2010 ORQ",
-          "sello": null,
-          "anio": "2010",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265258/2a7be016b6771c22536bf71a4daee627.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=24",
-          "motivos": [
-            "formato \"Artista - Título\" + contexto musical",
-            "año 2010"
-          ]
-        },
-        {
-          "id": 1265286,
-          "lote": "52",
-          "titulo": "CANARO Y SU ORQUESTA TIPICA – VOL.Nº 14  FRANCISCO CANARO – ODEON 1961 12 TEMAS - CANTAN: ERNESTO FAMÁ Y FRANCISCO AMOR",
-          "descripcion": null,
-          "artista": "CANARO Y SU ORQUESTA TIPICA",
-          "album": "VOL",
-          "sello": "Odeon",
-          "anio": "1961",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265286/3725746f1d01c96aa4c3be6a6fcd579f.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=52",
-          "motivos": [
-            "sello Odeon + contexto musical",
-            "año 1961"
-          ]
-        },
-        {
-          "id": 1265295,
-          "lote": "61",
-          "titulo": "Y SU ORQUESTA TIPICA ODEON/EMI 1971 Temas14 TANGOS ENTRE 1934 Y 1947 - CANTA: ALBERTO CASTILLO",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": "Odeon",
-          "anio": "1971",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265295/4c7ff89e429c2b282657edcb612553fe.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=61",
-          "motivos": [
-            "sello Odeon + contexto musical",
-            "año 1971"
-          ]
-        },
-        {
-          "id": 1265300,
-          "lote": "66",
-          "titulo": "RECUERDOS DE HECTOR MAURÉ ODEON/EMI 1967 Temas14 SERIE COLECCIÓN MUSICAL – H.MAURE Y SU ORQUESTA TIPICA",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": "Odeon",
-          "anio": "1967",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265300/877ba167c2ee2bc7b17ca29472c1d56f.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=66",
-          "motivos": [
-            "sello Odeon + contexto musical",
-            "año 1967"
-          ]
-        },
-        {
-          "id": 1265306,
-          "lote": "72",
-          "titulo": "BUENOS AIRES CONOCE A FLOREAL RUIZ RCA/VICTOR 1977 Temas12 ORQUESTA TIPICA PORTEÑA CON ARREGLOS DE RAUL GARELLO",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": "RCA",
-          "anio": "1977",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265306/bc98f1e6511a53c981ded4d00364996e.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=72",
-          "motivos": [
-            "sello RCA + contexto musical",
-            "año 1977"
-          ]
-        },
-        {
-          "id": 1265307,
-          "lote": "73",
-          "titulo": "LOS GRANDES EXITOS DE FLOREAL RUIZ MICROFON 1979 Temas12 INCLUYE: TODA MI VIDA, ROMANCE DE BARRIO, MARIA, EL MOTIVO, LOS MAREADOS",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": "Microfon",
-          "anio": "1979",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265307/c8cc01131052088e268338e223913076.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=73",
-          "motivos": [
-            "sello Microfon + contexto musical",
-            "año 1979"
-          ]
-        },
-        {
-          "id": 1265308,
-          "lote": "74",
-          "titulo": "Y SU ORQUESTA TIPICA – AYER EN EL TANGO RCA/CAMDEN 1963 Temas14 INCLUYE: NOSTALGIAS, CAMINITO, SENTIMIENTO GAUCHO, ADIOS MUCHACHOS",
-          "descripcion": null,
-          "artista": "Y SU ORQUESTA TIPICA",
-          "album": "AYER EN EL TANGO RCA/CAMDEN 1963 Temas14 INCLUYE: NOSTALGIAS, CAMINITO, SENTIMIE",
-          "sello": "RCA",
-          "anio": "1963",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265308/bf94a39cef24c1a0131d65dd86f6f779.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=74",
-          "motivos": [
-            "sello RCA + contexto musical",
-            "año 1963"
-          ]
-        },
-        {
-          "id": 1265311,
-          "lote": "77",
-          "titulo": "Y SU GRAN ORQUESTA LIRICA - SIN PALABRAS ODEON/EMI 1969 Temas14 CANTAN: MIGUEL MONTERO, NESTOR FABIAN, ENRIQUE LUCERO, CARLOS ACUÑA",
-          "descripcion": null,
-          "artista": "Y SU GRAN ORQUESTA LIRICA",
-          "album": "SIN PALABRAS ODEON/EMI 1969 Temas14 CANTAN: MIGUEL MONTERO, NESTOR FABIAN, ENRIQ",
-          "sello": "Odeon",
-          "anio": "1969",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265311/499fa114fdbef8c9c4f623a157b90c3c.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=77",
-          "motivos": [
-            "sello Odeon + contexto musical",
-            "año 1969"
-          ]
-        },
-        {
-          "id": 1265313,
-          "lote": "79",
-          "titulo": "120 TANGOS INOLVIDABLES – SELECC. R.DIGEST RCA 1969 Temas132 BOX CON 11 LPS INC.GARDEL, TROILO, D’ARIENZO, CANARO, RIVERO, GOYENECHE, ETC",
-          "descripcion": null,
-          "artista": null,
-          "album": "SELECC",
-          "sello": "RCA",
-          "anio": "1969",
-          "moneda": "$",
-          "base": 900,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265313/ee611f58ab91a969627073715a95a70c.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=79",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1969"
-          ]
-        },
-        {
-          "id": 1265314,
-          "lote": "80",
-          "titulo": "OBRAS GR.MAESTROS DE TODOS LOS TIEMPOS RCA 1961 Temas144 BOX 12 LPS INCL. BACH, MOZART, BEETHOVEN, CHOPIN, BRAHMS, TCHAIKOVSKY, ETC",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": "RCA",
-          "anio": "1961",
-          "moneda": "$",
-          "base": 500,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265314/ce27fa1b8178d3a5ae045b15be7f86e3.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=80",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1961"
-          ]
-        },
-        {
-          "id": 1265315,
-          "lote": "81",
-          "titulo": "IDEM 1er ALBUM (PEPE GUERRA/BRAULIO LOPEZ) ANTAR 1963 Temas12 INCLUYE: KY CHORORÓ, TIENTO, SOLEDAD, EL AGUATERITO, A ORILLAS DEL OLIMAR",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1963",
-          "moneda": "$",
-          "base": 500,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265315/c61065dc952df92c93b1b391a377d114.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=81",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1963"
-          ]
-        },
-        {
-          "id": 1265321,
-          "lote": "87",
-          "titulo": "DE COJINILLO – 3er. ALBUM ORFEO 1965 Temas12 INCLUYE: LA GALPONERA, REFALOSA, DEL QUE SE AUSENTA, TIERRA DE ARTIGAS",
-          "descripcion": null,
-          "artista": "DE COJINILLO",
-          "album": "3er",
-          "sello": null,
-          "anio": "1965",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265321/e9f0d6379c9486792b982359181b1a10.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=87",
-          "motivos": [
-            "dice \"álbum\"",
-            "año 1965"
-          ]
-        },
-        {
-          "id": 1265328,
-          "lote": "94",
-          "titulo": "CANCIONES CHUECAS ORFEO  1971 Temas12 TAPA DOBLE – INCL: GURISITO, EL CHUECO MACIEL, CIELITO DE LOS MUCHACHOS",
-          "descripcion": null,
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1971",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265328/8fcd8606f9402774d1468b96666cbaa9.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=94",
-          "motivos": [
-            "formato \"Artista - Título\" + contexto musical",
-            "año 1971"
-          ]
-        },
-        {
-          "id": 1265331,
-          "lote": "97",
-          "titulo": "LA LLUVIA TERMINO – 12º LP RCA 1969 Temas12 INCLUYE: LA LLUVIA TERMINO, ROCK DE LA CARCEL, LA FUENTE, SIMPLEMENTE ADIOS",
-          "descripcion": null,
-          "artista": "LA LLUVIA TERMINO",
-          "album": "12º LP RCA 1969 Temas12 INCLUYE: LA LLUVIA TERMINO, ROCK DE LA CARCEL, LA FUENTE",
-          "sello": "RCA",
-          "anio": "1969",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265331/a189f930acf980392099a816da45ff49.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8695?lote=97",
-          "motivos": [
-            "dice \"LP\"",
-            "año 1969"
-          ]
-        }
-      ],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8705",
@@ -2291,7 +1971,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8705",
       "totalLotes": 73,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8733",
@@ -2306,7 +1986,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8733",
       "totalLotes": 93,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8696",
@@ -2321,7 +2001,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8696",
       "totalLotes": 2,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     },
     {
       "id": "8680",
@@ -2336,7 +2016,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-14T09:26:27.842Z"
+      "datosDe": "2026-12-14T20:31:42.925Z"
     }
   ]
 }
