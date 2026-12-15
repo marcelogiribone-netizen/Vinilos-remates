@@ -1,434 +1,7 @@
 {
-  "generado": "2026-12-14T20:31:42.925Z",
+  "generado": "2026-12-15T15:20:24.528Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8653",
-      "nombre": "190 LOTES! ÚLTIMO GRAN REMATE DEL AÑO - ANTIGUEDADES, COLECCIONABLES, DOCUMENTOS Y MUCHO MÁS!",
-      "empresa": "De Araujo Subastas",
-      "departamento": "Montevideo",
-      "lugar": "Libres 1671 Esquina Terra, Montevideo",
-      "fecha": "14/12/2026, 18:00",
-      "fechaISO": "2026-12-14T21:00:00.000Z",
-      "timestamp": 1797282000,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8653",
-      "totalLotes": 185,
-      "vinilos": [
-        {
-          "id": 1255558,
-          "lote": "45",
-          "titulo": "Tetera de porcelana Schumann Bavaria con filetes dorados",
-          "descripcion": "Tetera de porcelana blanca Schumann (Bavaria) de cuerpo achatado, con filetes dorados en la tapa, el cuello y la base, y pomo con disco dorado. Sello verde \"Schumann Bavaria\" con escudo coronado en la base.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 400,
-          "oferta": 400,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1255558/c1b2c4d83fb1f4f375f6c2710f83eaef.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8653?lote=45",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1265888,
-          "lote": "179",
-          "titulo": "Central F.C.: disco simple con himnos y relatos de goles (1971) y banderín de época",
-          "descripcion": "Lote de dos piezas de colección de Central \r\nDisco: simple de 7 pulgadas, 33⅓ RPM, con funda naranja impresa con el listado de temas:\r\n\r\n• Lado 1: \"Himno a Central\" (Pintín Castellanos, 1971); el relato del primer gol a Rampla Juniors (Jorge Wild, 1970); \"Himno a Central\" en la versión de 1951 de Pintín Castellanos y Amadeo Ripollatti, por el Coral Estable Central F.C.; y el relato del segundo gol a Rampla.\r\n• Lado 2: \"Nyanzas y Malevos\"; el relato de un gol a Progreso (Isidro A. Zúcara, 1970); \"Nyanzas y Malevos\" en versión tango de 1951 con el Coral Estable; y la milonga \"La Puñalada\" de Pintín Castellanos y Celedonio Flores.\r\n\r\nBanderín: triangular, en rojo con rayas blancas y una franja diagonal azul con el monograma \"CFC\" en el centro. Lleva las leyendas \"Central\" y \"Uruguay\" y tiene ojal para colgar.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1971",
-          "moneda": "$",
-          "base": 800,
-          "oferta": 950,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1265888/1b59b53474f0e09835e29531846fafb6.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8653?lote=179",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1971"
-          ]
-        }
-      ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
-    },
-    {
-      "id": "6988",
-      "nombre": "GRAN REMATE IMPORTANTE COLECCIÓN - EL GRÁFICO",
-      "empresa": "Remates Squadroni",
-      "departamento": "Montevideo",
-      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
-      "fecha": "14/12/2026, 19:00",
-      "fechaISO": "2026-12-14T22:00:00.000Z",
-      "timestamp": 1797285600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/6988",
-      "totalLotes": 96,
-      "vinilos": [
-        {
-          "id": 998856,
-          "lote": "56",
-          "titulo": "El Gráfico, destacando en su portada una famosa fotografía de Diego Armando Maradona en slip, acompañada por el titular principal \"Este álbum merecía ser tapa\" y la promoción de un coleccionable de fotografías del siglo",
-          "descripcion": null,
-          "artista": "Diego Armando Maradona",
-          "album": "Este álbum merecía ser tapa",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/998856/f0d2e520b7547f9b31d2e5442a2a1bcd.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/6988?lote=56",
-          "motivos": [
-            "dice \"álbum\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
-    },
-    {
-      "id": "8675",
-      "nombre": "GRAN REMATE!!! Multirubro. Articulos Variados Todo nuevo sin uso. Atención Revendedores. Mercaderia a la Vista y sin reclamo. Los lotes tienen la base de la unidad pero debe de llevar todas las unidades que comprende el lote. Articulos del Hogar, BARRAS, decoracion, tecnología, electrodomesticos, perfumes, juguetes y muchos articulos mas. Sigo subiendo lotes hasta último momento. Se envía a todo el país. El envío lo abona al recibir.",
-      "empresa": "Claudia Fabiana Rodríguez Rodríguez",
-      "departamento": "Montevideo",
-      "lugar": "Palmar 2154, Montevideo",
-      "fecha": "14/12/2026, 19:00",
-      "fechaISO": "2026-12-14T22:00:00.000Z",
-      "timestamp": 1797285600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8675",
-      "totalLotes": 89,
-      "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
-    },
-    {
-      "id": "8430",
-      "nombre": "Liquidación de Bebidas!!! Se destacan Licores, whiskies y vinos de colección privada. Vasos, shots, vasos termicos ozark, yeti y stanley. Hieleras y artículos para vino (destapadores, tapones, etc.)",
-      "empresa": "Emiliano Olivaira Sanguinetti",
-      "departamento": "Canelones",
-      "lugar": "Ruta 8 km 23, Canelones",
-      "fecha": "14/12/2026, 19:30",
-      "fechaISO": "2026-12-14T22:30:00.000Z",
-      "timestamp": 1797287400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8430",
-      "totalLotes": 95,
-      "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
-    },
-    {
-      "id": "8620",
-      "nombre": "📣 ¡Primer remate virtual de Flaviana Martínez Remates!",
-      "empresa": "Flaviana Martinez",
-      "departamento": "Canelones",
-      "lugar": "Ruta 81 km 60, Canelones",
-      "fecha": "14/12/2026, 21:00",
-      "fechaISO": "2026-12-15T00:00:00.000Z",
-      "timestamp": 1797292800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8620",
-      "totalLotes": 61,
-      "vinilos": [
-        {
-          "id": 1250421,
-          "lote": "1",
-          "titulo": "VINILO LP BANDA DE LA ESCUELA MILITAR DE LA R.O.U. - \"MÚSICA MILITAR\" (SONDOR 44093)",
-          "descripcion": "Disco de vinilo LP 12\" original de época (sello Sondor, Serie Fase 8, 44093, Industria Uruguaya), interpretado por la Banda de la Escuela Militar de la República Oriental del Uruguay. Pieza de interés histórico y militar uruguayo.\r\n\r\nEstado: Usado, de época. Portada con marcas de desgaste/cinta y disco con rayas/marcas de uso acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": null,
-          "album": "MÚSICA MILITAR",
-          "sello": "Sondor",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250421/3d50765edcc565587e25ecff7156f039.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=1",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250435,
-          "lote": "2",
-          "titulo": "VINILO LP \"ZUM ZUM VOL. 2\" (ODEON URL 20716) – COMPILADO BEAT / BAILABLE AÑOS 60",
-          "descripcion": "Disco de vinilo LP 12\" original de época (sello Odeon URL 20716), pieza histórica ligada a la emblemática discoteca montevideana Zum Zum de fines de los años 60.\r\n\r\nEstado: Usado, de época. Portada con desgaste y marcas propias del paso del tiempo; disco con rayas/marcas de uso acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": null,
-          "album": "COMPILADO BEAT / BAILABLE AÑOS 60",
-          "sello": "Odeon",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250435/513d8a6ce6135fd0f80f96d751305d9a.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=2",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250450,
-          "lote": "3",
-          "titulo": "VINILO LP VARIOS ARTISTAS – \"MÁS SÓTANO BEAT\" (ALMENDRA, LOS GATOS, LOS IRACUNDOS) – EDICIÓN DE ÉPOCA",
-          "descripcion": "Disco de vinilo LP 12\" original de época (sello RCA Vik, Mono). Compilado histórico del rock y música beat rioplatense con temas de Almendra (Luis Alberto Spinetta), Los Gatos, Los Iracundos, Carlos Bisso y su Conexión N.º 5, La Joven Guardia, Nicola Di Bari, Tormenta, Donald y más.\r\n\r\nEstado: Usado, de época. Portada con desgaste natural en bordes y disco con marcas/rayas de uso acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": "VINILO LP VARIOS ARTISTAS",
-          "album": "\"MÁS SÓTANO BEAT\" (ALMENDRA, LOS GATOS, LOS IRACUNDOS) – EDICIÓN DE ÉPOCA",
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": 100,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250450/7f60390537afa162f28159b39c9493c8.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=3",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250460,
-          "lote": "4",
-          "titulo": "VINILO LP ALFREDO GOBBI CON JORGE MACIEL – \"ENTRADOR\" (RCA CAMDEN) – TANGO DE ÉPOCA",
-          "descripcion": "Disco de vinilo LP 12\" original de época (RCA Camden CAL-3239, Mono). Pieza muy buscada dentro del tango tradicional rioplatense interpretada por Alfredo Gobbi junto a Jorge Maciel. Incluye Si sos brujo, A media luz, Tierrita, Remembranza, Un tango para Chaplin, entre otros.\r\n\r\nEstado: Usado, de época. Portada con desgaste en bordes y disco con rayas/marcas de uso acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": "VINILO LP ALFREDO GOBBI CON JORGE MACIEL",
-          "album": "\"ENTRADOR\" (RCA CAMDEN) – TANGO DE ÉPOCA",
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250460/92685b4714ee9f29d314248ac495e302.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=4",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250463,
-          "lote": "5",
-          "titulo": "VINILO LP ABBA – \"SUPER TROUPER\" (CON TEMAS EN CASTELLANO) – EDICIÓN DE ÉPOCA",
-          "descripcion": "Disco de vinilo LP 12\" original de época del grupo sueco ABBA. Edición rioplatense con sticker frontal original anunciando los temas \"Felicidad\" y \"Andante, Andante\" cantados en castellano.\r\n\r\nEstado: Usado, de época. Portada en buen estado general con leve desgaste en bordes; disco con marcas/rayas superficiales acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": "VINILO LP ABBA",
-          "album": "\"SUPER TROUPER\" (CON TEMAS EN CASTELLANO) – EDICIÓN DE ÉPOCA",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250463/f3feb989e377ad53c31b6f679372b657.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=5",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250475,
-          "lote": "6",
-          "titulo": "VINILO LP JAIME ROOS – \"ESTA NOCHE (EN VIVO EN LA BARRACA)\" – INDUSTRIA URUGUAYA",
-          "descripcion": "Disco de vinilo LP 12\" original de época del reconocido músico uruguayo Jaime Roos, grabado en vivo en \"La Barraca\". Un clásico infaltable de la música popular uruguaya.\r\n\r\nEstado: Usado, de época. Portada con desgaste y marcas de uso en bordes; disco con rayas/marcas acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": "VINILO LP JAIME ROOS",
-          "album": "\"ESTA NOCHE (EN VIVO EN LA BARRACA)\" – INDUSTRIA URUGUAYA",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": 1600,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250475/e54c5e0573e21b6ef7ccf4af2d0ae75f.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=6",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250491,
-          "lote": "7",
-          "titulo": "VINILO LP CARLOS GARDEL – \"VOLUMEN N.º 42\" (ODEON URL 762) – INDUSTRIA URUGUAYA DE ÉPOCA",
-          "descripcion": "Disco de vinilo LP 12\" original de época (sello Odeon URL 762, Industria Uruguaya). Clásica edición con portada sepia del zorzal criollo; incluye El día que me quieras, La cumparsita, Silencio, Adiós muchachos, Mi noche triste y más.\r\n\r\nEstado: Usado, de época. Portada con desgaste, leve perforación en el frente y firmas de antiguo dueño en contratapa; disco con marcas/rayas de uso acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": "VINILO LP CARLOS GARDEL",
-          "album": "\"VOLUMEN N",
-          "sello": "Odeon",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250491/e3cd1fb1a2b071f68fd75f424236375d.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=7",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1251991,
-          "lote": "8",
-          "titulo": "VINILO LP CARLOS GARDEL – \"HABLA Y CANTA EN SUS PELÍCULAS\" (RCA VICTOR LPM-1230) – EDICIÓN DE ÉPOCA",
-          "descripcion": "Disco de vinilo LP 12\" original de época (sello RCA Victor LPM-1230, Edición Coleccionista, Industria Argentina). Reúne grabaciones originales de sus películas con palabras previas a cada tema; incluye Silencio, Mi Buenos Aires querido, Por una cabeza, Volver, Cuesta abajo y más.\r\n\r\nEstado: Usado, de época. Portada con desgaste, manchas del paso del tiempo y firmas de antiguo dueño; disco con marcas/rayas de uso acordes a su antigüedad (no probado). Se remata a la vista y en el estado en que se encuentra.",
-          "artista": "VINILO LP CARLOS GARDEL",
-          "album": "\"HABLA Y CANTA EN SUS PELÍCULAS\" (RCA VICTOR LPM-1230) – EDICIÓN DE ÉPOCA",
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1251991/709aee41dfe4ebc2b78578a0d47a6ff8.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=8",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250497,
-          "lote": "9",
-          "titulo": "LOTE DE 4 VINILOS LP DE TANGO CLÁSICO – ALBERTO CASTILLO, AGUSTÍN MAGALDI Y JUAN D'ARIENZO",
-          "descripcion": "Lote compuesto por 4 discos de vinilo LP 12\" originales de época de grandes figuras del tango:\r\n1. Juan D'Arienzo con su Orquesta Típica – Con tu compás (RCA Victor).\r\n2. Alberto Castillo y su orquesta típica (Odeon).\r\n3. Agustín Magaldi - Pedro Noda – Allá en el bajo (RCA Victor).\r\n4. Así es Agustín Magaldi (Music Hall).\r\n\r\nEstado: Usados, de época. Portadas con desgaste, firmas de antiguo dueño y roturas en bordes; discos con rayas/marcas de uso acordes a su antigüedad (no probados). Se remata el lote completo a la vista y en el estado en que se encuentra.",
-          "artista": null,
-          "album": "ALBERTO CASTILLO, AGUSTÍN MAGALDI Y JUAN D'ARIENZO",
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250497/cdde509cd5ebce3e6f7a8d85f8e82a51.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=9",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250821,
-          "lote": "10",
-          "titulo": "LOTE DE 4 VINILOS LP DE TANGO – FRANCISCO CANARO, QUINTETO PIRINCHO, FEDERICO/SASSONE Y ANTONIO BISIO",
-          "descripcion": "Lote compuesto por 4 discos de vinilo LP 12\" originales de época de orquestas típicas y acordeón:\r\n1. Los éxitos de Francisco Canaro (Odeon, Serie Éxitos Permanentes).\r\n2. Quinteto Pirincho – La cumparsita, Taquito militar y otros (Odeon).\r\n3. Domingo Federico / Florindo Sassone (RCA Camden, Época de Oro del Tango).\r\n4. Antonio Bisio – El Rey del Tango en Acordeón (CBS).\r\n\r\nEstado: Usados, de época. Portadas con desgaste y firmas de antiguo dueño; discos con rayas/marcas de uso acordes a su antigüedad (no probados). Se remata el lote completo a la vista y en el estado en que se encuentra.",
-          "artista": null,
-          "album": "FRANCISCO CANARO, QUINTETO PIRINCHO, FEDERICO/SASSONE Y ANTONIO BISIO",
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250821/2d1b1a5ebca197888662a9c44fcc27b8.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=10",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250869,
-          "lote": "11",
-          "titulo": "LOTE DE 3 VINILOS LP RETRO EN ESPAÑOL – MÚSICA EN LIBERTAD VOL. 1, ALDO MONGES Y BANDA SEVILLA",
-          "descripcion": "Lote compuesto por 3 discos de vinilo LP 12\" originales de época:\r\n1. Música en Libertad – Volumen 1 (Music Hall).\r\n2. Aldo Monges – Olvídame muchacha (Microfon).\r\n3. Banda Sevilla – Sangre y Arena (Philips, pasodobles).\r\n\r\nEstado: Usados, de época. Portadas con desgaste pronunciado, firmas y lomo encintado (en Sangre y Arena); discos con rayas/marcas de uso acordes a su antigüedad (no probados). Se remata el lote completo a la vista y en el estado en que se encuentra.",
-          "artista": null,
-          "album": "MÚSICA EN LIBERTAD VOL",
-          "sello": "Philips",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250869/a16c6841ddc6e325173e2a78b015f8f0.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=11",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1250857,
-          "lote": "12",
-          "titulo": "LOTE DE 4 VINILOS LP INTERNACIONALES AÑOS 70/80 – HOT SHOT, SEALS & CROFTS, KENNY ROGERS Y SÚPER ÉXITOS RCA",
-          "descripcion": "Lote compuesto por 4 discos de vinilo LP 12\" originales de época de música pop, disco y country:\r\n1. Hot Shot (Compilado RCA con Tavares, Pointer Sisters, ABBA, Frida, Aurra y más).\r\n2. Seals and Crofts – Takin' It Easy.\r\n3. Kenny Rogers – Greatest Hits (Edición Brasil, 1988, sello RCA Victor), entregado en funda original de Kenny Rogers – They Don't Make Them Like They Used To (Edición Uruguay, 1987). EL DISCO NO COINCIDE CON LA PORTADA\r\n4. Súper Éxitos RCA (Compilado variado).\r\n\r\nEstado: Usados, de época. Portadas con desgaste pronunciado (especialmente Súper Éxitos RCA, con roturas en tapa); discos con rayas/marcas de uso acordes a su antigüedad (no probados). Se remata el lote completo a la vista y en el estado en que se encuentra.",
-          "artista": null,
-          "album": null,
-          "sello": "RCA",
-          "anio": "1988",
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1250857/959fc73cd851f11f4a4f95ef15b08907.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=12",
-          "motivos": [
-            "dice \"vinilo\"",
-            "dice \"LP\"",
-            "\"disco de vinilo\"",
-            "año 1988"
-          ]
-        },
-        {
-          "id": 1252334,
-          "lote": "13",
-          "titulo": "LOTE DE 10 VINILOS CHICOS 7\" - SANDRO, LOS IRACUNDOS, PINTURA FRESCA, LAS SANDÍAS Y MÁS",
-          "descripcion": "Lote de 10 discos de vinilo chicos de 7 pulgadas, ediciones uruguayas de época (sellos Sondor, Orfeo, CBS, RCA Victor, Odeon, Rodnar).\r\nIncluye discos de:\r\n• Sandro (La vida sigue igual)\r\n• Los Iracundos (El polvo de nuestro adiós)\r\n• Pintura Fresca (Creo quererte)\r\n• Las Sandías (Candida)\r\n• Los Tíos Queridos (Si me ves volar)\r\n• Los Tres Sudamericanos (Santa Claus viene a la ciudad)\r\n• Lafayette (Navidad con Lafayette)\r\n• Franck Pourcel (La danza de Zorba)\r\n• Buenaventura Romero (Tu nombre)\r\n• Lucho Hernán y Los Grecos (Amor astrológico)\r\n\r\nEstado: Se entregan sueltos sin carátula/funda (como se ve en las imágenes). Los vinilos presentan marcas superficiales de uso normal de época y anotaciones manuscritas en las etiquetas centrales. Se rematan a la vista y en el estado en que se encuentran.",
-          "artista": null,
-          "album": "SANDRO, LOS IRACUNDOS, PINTURA FRESCA, LAS SANDÍAS Y MÁS",
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 100,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1252334/deb6545bbfdd9fe67349c53d9239aea4.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=13",
-          "motivos": [
-            "dice \"vinilo\"",
-            "\"disco de vinilo\""
-          ]
-        },
-        {
-          "id": 1260705,
-          "lote": "53",
-          "titulo": "ANTIGUA MÁQUINA DE PICAR CARNE MANUAL ELMA N.º 5",
-          "descripcion": "Picadora de carne manual clásica de mesa de la marca española Elma (Mondragón), con marca y número \"5\" fundidos en relieve en el cuerpo. Cuenta con sistema de fijación mediante prensa de tornillo inferior, disco perforado, rosca frontal y manivela lateral con mango de madera.\r\n• Época: Mediados del siglo XX (c. 1940–1960).\r\n• Material: Hierro fundido estañado y empuñadura de madera.\r\n• Medidas: 25 cm de alto total (con el tornillo extendido) x 18 cm de ancho y 7,5 cm de diámetro de boca aproximadamente.\r\n• Estado: Completa y operativa (mecanismo girando, como se aprecia en el video). Apta para uso gastronómico previo acondicionamiento y limpieza del óxido superficial, o ideal para decoración rústica. Presenta desgaste del baño estañado original acorde a su antigüedad.",
-          "artista": null,
-          "album": null,
-          "sello": null,
-          "anio": "1940",
-          "moneda": "$",
-          "base": 300,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260705/b82c11d9cd28756cf6d91a5f535ebc08.jpeg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8620?lote=53",
-          "motivos": [
-            "dice \"disco\"",
-            "año 1940"
-          ]
-        }
-      ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
-    },
-    {
-      "id": "8687",
-      "nombre": "GRAN REMATE MULTIRUBRO, JUGETERÍA, ADORNOS, PIEZAS DE COLECCIÓN Y MÁS",
-      "empresa": "Remates Squadroni",
-      "departamento": "Montevideo",
-      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
-      "fecha": "15/12/2026, 19:00",
-      "fechaISO": "2026-12-15T22:00:00.000Z",
-      "timestamp": 1797372000,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8687",
-      "totalLotes": 131,
-      "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
-    },
     {
       "id": "8724",
       "nombre": "INIGUALABLE remate de antigüedades seleccionadas, carteles esmaltados, faroles, candados, mates, bombillas, cuchillos y muchoooo más... como solo RDV sabe ofrecerte. 2 días seguidos...DÍA 1 Mar 15/12 Lotes 1 al 154 y DÍA 2 Mie 16/12 desde el lote 155 al final",
@@ -497,7 +70,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8714",
@@ -512,7 +85,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8714",
       "totalLotes": 117,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8710",
@@ -525,9 +98,9 @@
       "timestamp": 1797444000,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8710",
-      "totalLotes": 112,
+      "totalLotes": 113,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8508",
@@ -542,7 +115,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8508",
       "totalLotes": 100,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8731",
@@ -555,9 +128,9 @@
       "timestamp": 1797458400,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8731",
-      "totalLotes": 95,
+      "totalLotes": 98,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8526",
@@ -572,7 +145,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8526",
       "totalLotes": 190,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8668",
@@ -636,7 +209,7 @@
           "anio": "1958",
           "moneda": "$",
           "base": 1500,
-          "oferta": 1500,
+          "oferta": 1550,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258205/5ddb883f82f21ce27f2141844b3ad4ce.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=3",
           "motivos": [
@@ -1173,7 +746,7 @@
           "anio": null,
           "moneda": "$",
           "base": 790,
-          "oferta": 790,
+          "oferta": 840,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260254/fb4b555f1f6102eba49b8aba3e71bb29.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=174",
           "motivos": [
@@ -1191,7 +764,7 @@
           "anio": "1940",
           "moneda": "$",
           "base": 450,
-          "oferta": 1600,
+          "oferta": 1650,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260269/05136e7d3da7a64f3dbace62d8fc98dd.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=189",
           "motivos": [
@@ -1265,7 +838,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": null,
+          "oferta": 150,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260296/7d2e2bc1d9b9a28df634ef19336d4ab5.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=216",
           "motivos": [
@@ -1283,7 +856,7 @@
           "anio": "2016",
           "moneda": "$",
           "base": 200,
-          "oferta": null,
+          "oferta": 200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262820/a9d24e8b2f1c85547df60da9b678c4db.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=224",
           "motivos": [
@@ -1302,7 +875,7 @@
           "anio": "2023",
           "moneda": "$",
           "base": 250,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262821/1159c67ee5b5dc68c192816cb912bd11.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=225",
           "motivos": [
@@ -1340,7 +913,7 @@
           "anio": "2005",
           "moneda": "$",
           "base": 490,
-          "oferta": 490,
+          "oferta": 540,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262851/decc08022ff225713caed3a0f9f867c3.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=254",
           "motivos": [
@@ -1509,7 +1082,7 @@
           "anio": "2007",
           "moneda": "$",
           "base": 750,
-          "oferta": 750,
+          "oferta": 800,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262889/95f36ffc7bf5a09a0d0d63e12930cecc.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=292",
           "motivos": [
@@ -1528,7 +1101,7 @@
           "anio": "2001",
           "moneda": "$",
           "base": 590,
-          "oferta": null,
+          "oferta": 590,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262890/02088963929cff45d7b2de0af93407a4.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=293",
           "motivos": [
@@ -1556,7 +1129,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8730",
@@ -1571,7 +1144,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8730",
       "totalLotes": 154,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8707",
@@ -1586,7 +1159,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8707",
       "totalLotes": 217,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8655",
@@ -1735,7 +1308,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8552",
@@ -1750,7 +1323,37 @@
       "url": "https://www.remotes.com.uy/participar/remate/8552",
       "totalLotes": 138,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
+    },
+    {
+      "id": "8675",
+      "nombre": "GRAN REMATE!!! Multirubro. Articulos Variados Todo nuevo sin uso. Atención Revendedores. Mercaderia a la Vista y sin reclamo. Los lotes tienen la base de la unidad pero debe de llevar todas las unidades que comprende el lote. Articulos del Hogar, BARRAS, decoracion, tecnología, electrodomesticos, perfumes, juguetes y muchos articulos mas. Sigo subiendo lotes hasta último momento. Se envía a todo el país. El envío lo abona al recibir.",
+      "empresa": "Claudia Fabiana Rodríguez Rodríguez",
+      "departamento": "Montevideo",
+      "lugar": "Palmar 2154, Montevideo",
+      "fecha": "17/12/2026, 19:00",
+      "fechaISO": "2026-12-17T22:00:00.000Z",
+      "timestamp": 1797544800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8675",
+      "totalLotes": 154,
+      "vinilos": [],
+      "datosDe": "2026-12-15T15:20:24.528Z"
+    },
+    {
+      "id": "8687",
+      "nombre": "GRAN REMATE MULTIRUBRO, JUGETERÍA, ADORNOS, PIEZAS DE COLECCIÓN Y MÁS",
+      "empresa": "Remates Squadroni",
+      "departamento": "Montevideo",
+      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
+      "fecha": "17/12/2026, 19:00",
+      "fechaISO": "2026-12-17T22:00:00.000Z",
+      "timestamp": 1797544800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8687",
+      "totalLotes": 131,
+      "vinilos": [],
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8228",
@@ -1765,7 +1368,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8228",
       "totalLotes": 286,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8709",
@@ -1780,7 +1383,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8709",
       "totalLotes": 93,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8528",
@@ -1795,7 +1398,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8528",
       "totalLotes": 122,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8700",
@@ -1877,7 +1480,7 @@
           "sello": null,
           "anio": null,
           "moneda": "$",
-          "base": 400,
+          "base": 200,
           "oferta": null,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262021/75bd212940f09226b59673c1662fa3f9.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8700?lote=80",
@@ -1886,7 +1489,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8712",
@@ -1956,7 +1559,22 @@
           ]
         }
       ],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
+    },
+    {
+      "id": "8751",
+      "nombre": "Te invitamos a una gran subasta de coleccionismo, antigüedades y objetos vintage con más de 100 lotes seleccionados, donde se destacan una imperdible serie de Jarras Paysandú (incluyendo las escasas ediciones de 1971 y 1972), termos antiguos importados, yerberas y latas de época, cartelería vial en chapa pesada, artículos náuticos, coleccionables de Coca-Cola y bebidas históricas, relojes conmemorativos, porcelana, numismática y un espectacular combinado Motorola USA funcionando impecable. ¡Hacemos envíos a todo el Uruguay! Participá en vivo a través de www.remotes.com.uy, seguinos en Instagram y Facebook como @fmsubastas o consultá por el catálogo completo al 091 758 771 (Martillero Público Juan Flores — Mat. 7323).",
+      "empresa": "Flores Montaña Subastas",
+      "departamento": "SALTO",
+      "lugar": "SALTO, SALTO",
+      "fecha": "18/12/2026, 20:00",
+      "fechaISO": "2026-12-18T23:00:00.000Z",
+      "timestamp": 1797634800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8751",
+      "totalLotes": 112,
+      "vinilos": [],
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8705",
@@ -1971,7 +1589,22 @@
       "url": "https://www.remotes.com.uy/participar/remate/8705",
       "totalLotes": 73,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
+    },
+    {
+      "id": "8565",
+      "nombre": "GRAN LIQUIDACIÒN POR CIERRE DE CASA DE ANTIGUEDADES Y REGALERÌA. APROVECHÀ REGALOS EXLUSIVOS. COMPRAS MAYORES A $5000 CON MERCADO PAGO HASTA EN 12 PAGOS(10 % ADICIONAL). CONSULTAS: 093 793 593 ENVÌOS A TODO EL PAIS",
+      "empresa": "Import Remates",
+      "departamento": "Montevideo",
+      "lugar": "Angel Salvo 24, Montevideo",
+      "fecha": "20/12/2026, 18:00",
+      "fechaISO": "2026-12-20T21:00:00.000Z",
+      "timestamp": 1797800400,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8565",
+      "totalLotes": 211,
+      "vinilos": [],
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8733",
@@ -1986,7 +1619,22 @@
       "url": "https://www.remotes.com.uy/participar/remate/8733",
       "totalLotes": 93,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
+    },
+    {
+      "id": "8726",
+      "nombre": "Último Domingo del año con gran Remate Liquidación de importante piso en pocitos destacando mobiliario de calidad, gran colección de libros de arte entre otros, accesorios personales,  fotografía, telescopio, binoculares, espada Toledo,Adornos,  cerámicas del taller Nowinsky y gran colección de Pintura Nacional, Miguel de Vita,  Aneff, Nantes,  Hugo Longa, Pavlozki,.....Seleccionados lotes! IMPERDIBLE",
+      "empresa": "ElEjido",
+      "departamento": "MONTEVIDEO",
+      "lugar": "EJIDO 932, MONTEVIDEO",
+      "fecha": "20/12/2026, 19:30",
+      "fechaISO": "2026-12-20T22:30:00.000Z",
+      "timestamp": 1797805800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8726",
+      "totalLotes": 151,
+      "vinilos": [],
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8696",
@@ -2001,7 +1649,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8696",
       "totalLotes": 2,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     },
     {
       "id": "8680",
@@ -2016,7 +1664,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-14T20:31:42.925Z"
+      "datosDe": "2026-12-15T15:20:24.528Z"
     }
   ]
 }
