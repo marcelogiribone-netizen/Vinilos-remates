@@ -1,92 +1,7 @@
 {
-  "generado": "2026-12-15T15:20:24.528Z",
+  "generado": "2026-12-16T00:06:19.278Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8724",
-      "nombre": "INIGUALABLE remate de antigüedades seleccionadas, carteles esmaltados, faroles, candados, mates, bombillas, cuchillos y muchoooo más... como solo RDV sabe ofrecerte. 2 días seguidos...DÍA 1 Mar 15/12 Lotes 1 al 154 y DÍA 2 Mie 16/12 desde el lote 155 al final",
-      "empresa": "Rincón del Vintage",
-      "departamento": "Montevideo",
-      "lugar": "Av. Rivera 3025 y Llambi, Montevideo",
-      "fecha": "15/12/2026, 19:30",
-      "fechaISO": "2026-12-15T22:30:00.000Z",
-      "timestamp": 1797373800,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8724",
-      "totalLotes": 350,
-      "vinilos": [
-        {
-          "id": 1264590,
-          "lote": "172",
-          "titulo": "Descomunal victrola o fonógrafo de pie antiguo BRUNSWICK modelo 10-7, americana, de 1923. A una de las puertitas le falta el tirador y una tirita de la decoración de madera y la tapa tiene un revestimiento de cármica que no es original. Algunas de las patas está un poco floja pero no compromete su estabilidad. Funciona Ok tal como se aprecia en el video. Mide 82x54x54cm. Van 2 discos de regalo \"LA CUMPARSITA\" y \"LOS PATINADORES\". NO SE ENVÍA. SOLO RETIRO PRESENCIAL",
-          "descripcion": null,
-          "artista": null,
-          "album": "LA CUMPARSITA",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 7500,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1264590/ec4fb3412bcc673757ed087e930a9bf1.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8724?lote=172",
-          "motivos": [
-            "dice \"disco\""
-          ]
-        },
-        {
-          "id": 1264591,
-          "lote": "173",
-          "titulo": "Gran lote de discos de pasta diferentes y antiguos, a clasificar. Muchos de ellos son de AGUSTÍN MAGALDI. Algunos pueden presentar roturas, se venden sin probar. Todos son del sello VÍCTOR. Muchos de los protectores no corresponden al disco en el que están. Miden 25cm de diámetro",
-          "descripcion": null,
-          "artista": "AGUSTÍN MAGALDI. Algunos",
-          "album": null,
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 800,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1264591/10939d9ecdf6ae0705f7932ea90909ac.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8724?lote=173",
-          "motivos": [
-            "\"discos de pasta\" (78 RPM)"
-          ]
-        },
-        {
-          "id": 1264592,
-          "lote": "174",
-          "titulo": "Gran lote de discos de pasta diferentes y antiguos, a clasificar. Muchos de ellos son de AGUSTÍN MAGALDI. Algunos pueden presentar roturas, se venden sin probar. Se incluyen discos de varios sellos diferentes: BRUNSWICK, RCA VÍCTOR, DECCA, ANTAR, ODEON, SONDOR y 1 álbum con opciones variadas. Muchos de los protectores no corresponden al disco en el que están. Miden 25cm de diámetro",
-          "descripcion": null,
-          "artista": "AGUSTÍN MAGALDI. Algunos",
-          "album": null,
-          "sello": "RCA",
-          "anio": null,
-          "moneda": "$",
-          "base": 800,
-          "oferta": null,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1264592/d96853a85e1868d08de4aaa588f0e8a2.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8724?lote=174",
-          "motivos": [
-            "\"discos de pasta\" (78 RPM)"
-          ]
-        }
-      ],
-      "datosDe": "2026-12-15T15:20:24.528Z"
-    },
-    {
-      "id": "8714",
-      "nombre": "¡Se viene una subasta imperdible! Desde Salto, Uruguay, ponemos a consideración lotes cargados de historia, nostalgia y piezas de colección: porcelana francesa Limoges con sello de Bazar Colón, cerámica de autor uruguaya en gres cocido, chapas publicitarias antiguas de calle y Coca-Cola, radios y veladoras con forma de cachila, juguetes de época, latas litografiadas, llaveros conmemorativos, antigüedades, coleccionables y mucho más, con bases accesibles desde $200. Seguí la transmisión en vivo a través de www.remotes.com.uy y participá desde cualquier punto del país, con envíos a todo Uruguay por DAC y Correo. Consultas y contacto al 091 758 771 y en nuestras redes @fmsubastas. ¡No te lo pierdas!",
-      "empresa": "Flores Montaña Subastas",
-      "departamento": "SALTO",
-      "lugar": "SALTO, SALTO",
-      "fecha": "15/12/2026, 20:00",
-      "fechaISO": "2026-12-15T23:00:00.000Z",
-      "timestamp": 1797375600,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8714",
-      "totalLotes": 117,
-      "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
-    },
     {
       "id": "8710",
       "nombre": "ÚLTIMO REMATE DEL AÑO❗️",
@@ -98,9 +13,9 @@
       "timestamp": 1797444000,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8710",
-      "totalLotes": 113,
+      "totalLotes": 114,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8508",
@@ -113,9 +28,9 @@
       "timestamp": 1797454800,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8508",
-      "totalLotes": 100,
+      "totalLotes": 105,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8731",
@@ -128,24 +43,9 @@
       "timestamp": 1797458400,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8731",
-      "totalLotes": 98,
+      "totalLotes": 99,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
-    },
-    {
-      "id": "8526",
-      "nombre": "LIQUIDACION POR VENTA EN CASA DE COLONIA LINDO REMATE DESTACANDO COPITAS DEL REAL  DE SAN CARLOS, ARTICULOS VARIOS COLECCIONABLES, MUY LINDOS LOTES DE COCINA, SARTEN Y OLLA ESSEN CON TAPAS, CANTIDAD DE VASOS, LOZA, LOZA OLMOS, ADORNOS VARIOS, ELECTRODOMESTICOS CHICOS, TERMOFON DE COLECCION, ROPEROS, CAMAS DE 1 PLAZA, SOMMIER DE 1 PLAZA, PARTE DE ARRIBA DE MUEBLE LIVING, HERRAMIENTAS DE MANO, ETC ETC LINDO REMATE VEALO USTED MISMO !!! ON LINE 241 COLONIA",
-      "empresa": "Gardiol y otros",
-      "departamento": "Colonia",
-      "lugar": "Colonia, Colonia",
-      "fecha": "16/12/2026, 19:00",
-      "fechaISO": "2026-12-16T22:00:00.000Z",
-      "timestamp": 1797458400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8526",
-      "totalLotes": 190,
-      "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8668",
@@ -209,7 +109,7 @@
           "anio": "1958",
           "moneda": "$",
           "base": 1500,
-          "oferta": 1550,
+          "oferta": 1600,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258205/5ddb883f82f21ce27f2141844b3ad4ce.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=3",
           "motivos": [
@@ -228,7 +128,7 @@
           "anio": "2008",
           "moneda": "$",
           "base": 1500,
-          "oferta": 1500,
+          "oferta": 3400,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258206/84847c3f1ea9b833fb103e890da7b41c.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=4",
           "motivos": [
@@ -304,7 +204,7 @@
           "anio": "1950",
           "moneda": "$",
           "base": 250,
-          "oferta": 250,
+          "oferta": 350,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260134/7268fdeaf3d1a3017e64bc0afe2e3535.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=52",
           "motivos": [
@@ -746,7 +646,7 @@
           "anio": null,
           "moneda": "$",
           "base": 790,
-          "oferta": 840,
+          "oferta": 1440,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260254/fb4b555f1f6102eba49b8aba3e71bb29.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=174",
           "motivos": [
@@ -838,7 +738,7 @@
           "anio": null,
           "moneda": "$",
           "base": 150,
-          "oferta": 150,
+          "oferta": 200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1260296/7d2e2bc1d9b9a28df634ef19336d4ab5.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=216",
           "motivos": [
@@ -913,7 +813,7 @@
           "anio": "2005",
           "moneda": "$",
           "base": 490,
-          "oferta": 540,
+          "oferta": 740,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262851/decc08022ff225713caed3a0f9f867c3.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=254",
           "motivos": [
@@ -1082,7 +982,7 @@
           "anio": "2007",
           "moneda": "$",
           "base": 750,
-          "oferta": 800,
+          "oferta": 2200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262889/95f36ffc7bf5a09a0d0d63e12930cecc.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=292",
           "motivos": [
@@ -1101,7 +1001,7 @@
           "anio": "2001",
           "moneda": "$",
           "base": 590,
-          "oferta": 590,
+          "oferta": 790,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262890/02088963929cff45d7b2de0af93407a4.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8668?lote=293",
           "motivos": [
@@ -1129,11 +1029,11 @@
           ]
         }
       ],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8730",
-      "nombre": "Excepcional remate de Coleccionables, Juguetes antiguos, Repuestos de cachila, calefones, mobiliario y mas",
+      "nombre": "Excepcional remate de Coleccionables: Juguetes antiguos, Calendofilia, Repuestos de cachila, mobiliario y otros",
       "empresa": "Fernando Nalerio",
       "departamento": "Montevideo",
       "lugar": "Barrios Amorin y Paysandu , Montevideo",
@@ -1142,9 +1042,9 @@
       "timestamp": 1797460200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8730",
-      "totalLotes": 154,
+      "totalLotes": 153,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8707",
@@ -1159,7 +1059,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8707",
       "totalLotes": 217,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8655",
@@ -1308,7 +1208,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8552",
@@ -1323,7 +1223,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8552",
       "totalLotes": 138,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8675",
@@ -1336,9 +1236,9 @@
       "timestamp": 1797544800,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8675",
-      "totalLotes": 154,
+      "totalLotes": 186,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8687",
@@ -1353,7 +1253,22 @@
       "url": "https://www.remotes.com.uy/participar/remate/8687",
       "totalLotes": 131,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
+    },
+    {
+      "id": "8526",
+      "nombre": "LIQUIDACION POR VENTA EN CASA DE COLONIA LINDO REMATE DESTACANDO COPITAS DEL REAL  DE SAN CARLOS, ARTICULOS VARIOS COLECCIONABLES, MUY LINDOS LOTES DE COCINA, SARTEN Y OLLA ESSEN CON TAPAS, CANTIDAD DE VASOS, LOZA, LOZA OLMOS, ADORNOS VARIOS, ELECTRODOMESTICOS CHICOS, TERMOFON DE COLECCION, ROPEROS, CAMAS DE 1 PLAZA, SOMMIER DE 1 PLAZA, PARTE DE ARRIBA DE MUEBLE LIVING, HERRAMIENTAS DE MANO, ETC ETC LINDO REMATE VEALO USTED MISMO !!! ON LINE 241 COLONIA",
+      "empresa": "Gardiol y otros",
+      "departamento": "Colonia",
+      "lugar": "Colonia, Colonia",
+      "fecha": "17/12/2026, 19:00",
+      "fechaISO": "2026-12-17T22:00:00.000Z",
+      "timestamp": 1797544800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8526",
+      "totalLotes": 190,
+      "vinilos": [],
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8228",
@@ -1366,9 +1281,9 @@
       "timestamp": 1797546600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8228",
-      "totalLotes": 286,
+      "totalLotes": 287,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8709",
@@ -1383,7 +1298,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8709",
       "totalLotes": 93,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8528",
@@ -1398,7 +1313,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8528",
       "totalLotes": 122,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8700",
@@ -1411,7 +1326,7 @@
       "timestamp": 1797627600,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8700",
-      "totalLotes": 277,
+      "totalLotes": 278,
       "vinilos": [
         {
           "id": 1261102,
@@ -1481,7 +1396,7 @@
           "anio": null,
           "moneda": "$",
           "base": 200,
-          "oferta": null,
+          "oferta": 200,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1262021/75bd212940f09226b59673c1662fa3f9.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8700?lote=80",
           "motivos": [
@@ -1489,7 +1404,22 @@
           ]
         }
       ],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
+    },
+    {
+      "id": "8753",
+      "nombre": "LINDOS LOTES ▶️ANTIGUEDADES , ➡️ADORNOS➡️JARRAS▶️PORRONES ➡️ BOTELLAS y MÁS✅ 092113612 ✅ 099 23 45 11 ⛔️  VIERNES 18/12 a las 18:30hs. REALIZAMOS ENVÍOS A TODO EL PAIS",
+      "empresa": "Remates República",
+      "departamento": "Montevideo",
+      "lugar": "Venezuela 1327 casi Libertador , Montevideo",
+      "fecha": "18/12/2026, 18:30",
+      "fechaISO": "2026-12-18T21:30:00.000Z",
+      "timestamp": 1797629400,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8753",
+      "totalLotes": 88,
+      "vinilos": [],
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8712",
@@ -1559,7 +1489,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8751",
@@ -1574,7 +1504,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8751",
       "totalLotes": 112,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8705",
@@ -1589,7 +1519,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8705",
       "totalLotes": 73,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8565",
@@ -1604,7 +1534,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8565",
       "totalLotes": 211,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8733",
@@ -1619,7 +1549,22 @@
       "url": "https://www.remotes.com.uy/participar/remate/8733",
       "totalLotes": 93,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
+    },
+    {
+      "id": "8619",
+      "nombre": "ULTIMO REMATE DE PINACOTECA 2026 - ARTISTAS NACIONALES E INTERNACIONALES - DESTACAMOS COLECCION PRIVADA DE ITALO URUGUAYA ROSITA DIAZ  - SAUL MERLA - HUGO NANTES - VERNAZZA - DANTE COLA - ANDRES MONTANI - CASTELLANO - BENGOA Y MAS. INFO Y EXHIBICION 096130810",
+      "empresa": "Martin Palermo",
+      "departamento": "Montevideo",
+      "lugar": "Ciudad vieja , Montevideo",
+      "fecha": "20/12/2026, 19:00",
+      "fechaISO": "2026-12-20T22:00:00.000Z",
+      "timestamp": 1797804000,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8619",
+      "totalLotes": 59,
+      "vinilos": [],
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8726",
@@ -1634,7 +1579,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8726",
       "totalLotes": 151,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8696",
@@ -1649,7 +1594,22 @@
       "url": "https://www.remotes.com.uy/participar/remate/8696",
       "totalLotes": 2,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
+    },
+    {
+      "id": "8643",
+      "nombre": "Último Remate Del Año!!! utilitarios del hogar , mobiliario,  audio, cocina, antiguedades, coleccionables, muchos muebles en roble y una gran pinacoteca antigua. Imperdible! RETIRO ESTRICTO DENTRO DE LAS 48 HS HABILES .",
+      "empresa": "ElEjido",
+      "departamento": "MONTEVIDEO",
+      "lugar": "EJIDO 932, MONTEVIDEO",
+      "fecha": "21/12/2026, 19:30",
+      "fechaISO": "2026-12-21T22:30:00.000Z",
+      "timestamp": 1797892200,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8643",
+      "totalLotes": 169,
+      "vinilos": [],
+      "datosDe": "2026-12-16T00:06:19.278Z"
     },
     {
       "id": "8680",
@@ -1664,7 +1624,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-15T15:20:24.528Z"
+      "datosDe": "2026-12-16T00:06:19.278Z"
     }
   ]
 }
