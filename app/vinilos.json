@@ -1,86 +1,7 @@
 {
-  "generado": "2026-12-21T11:36:24.029Z",
+  "generado": "2026-12-22T02:36:46.943Z",
   "fallos": 0,
   "remates": [
-    {
-      "id": "8766",
-      "nombre": "TODO PRONTO!! REMATAZO!!! Muchísimos regalos para este 24, mercadería sin uso para grandes y chicos.Remates Nenhof, antigüedades, coleccionismo, bazar, adornos y más.",
-      "empresa": "Nenhof",
-      "departamento": "Montevideo",
-      "lugar": "Gregorio Suárez 2772, Montevideo",
-      "fecha": "21/12/2026, 17:00",
-      "fechaISO": "2026-12-21T20:00:00.000Z",
-      "timestamp": 1797883200,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8766",
-      "totalLotes": 310,
-      "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
-    },
-    {
-      "id": "8687",
-      "nombre": "GRAN REMATE MULTIRUBRO, JUGETERÍA, ADORNOS, PIEZAS DE COLECCIÓN Y MÁS",
-      "empresa": "Remates Squadroni",
-      "departamento": "Montevideo",
-      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
-      "fecha": "21/12/2026, 19:00",
-      "fechaISO": "2026-12-21T22:00:00.000Z",
-      "timestamp": 1797890400,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8687",
-      "totalLotes": 102,
-      "vinilos": [
-        {
-          "id": 1258458,
-          "lote": "56",
-          "titulo": "Banda Sonora Original \"Naranja Mecánica\" de Stanley Kubrick - Vinilo",
-          "descripcion": null,
-          "artista": "Stanley Kubrick",
-          "album": "Naranja Mecánica",
-          "sello": null,
-          "anio": null,
-          "moneda": "$",
-          "base": 300,
-          "oferta": 300,
-          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258458/69f55b3bf9416b8bf43ebfd397c883fb.jpg",
-          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8687?lote=56",
-          "motivos": [
-            "dice \"vinilo\""
-          ]
-        }
-      ],
-      "datosDe": "2026-12-21T11:36:24.029Z"
-    },
-    {
-      "id": "8696",
-      "nombre": "VENTA FIN DE AÑO!!! SE SUBASTA MOTONETA VESPA MODELO 1964 DE COLECCIÓN!!! HECHA A NUEVO!!! NUNCA SE USÓ LUEGO DE PASAR POR EL SERVICE OFICIAL VESPA (CARLOS DE LEMOS). PATENTE Y SOA  AL DIA. CILINDRADA:150. COLOR : ROJO. PASAJEROS:2 . EJES:2.",
-      "empresa": "Horacio Sebastián González Rodríguez",
-      "departamento": "Montevideo",
-      "lugar": "La Blanqueada, Montevideo",
-      "fecha": "21/12/2026, 19:30",
-      "fechaISO": "2026-12-21T22:30:00.000Z",
-      "timestamp": 1797892200,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8696",
-      "totalLotes": 2,
-      "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
-    },
-    {
-      "id": "8643",
-      "nombre": "Último Remate Del Año!!! utilitarios del hogar , mobiliario,  audio, cocina, antiguedades, coleccionables, muchos muebles en roble y una gran pinacoteca antigua. Imperdible! RETIRO ESTRICTO DENTRO DE LAS 48 HS HABILES .",
-      "empresa": "ElEjido",
-      "departamento": "MONTEVIDEO",
-      "lugar": "EJIDO 932, MONTEVIDEO",
-      "fecha": "21/12/2026, 19:30",
-      "fechaISO": "2026-12-21T22:30:00.000Z",
-      "timestamp": 1797892200,
-      "fechaDudosa": false,
-      "url": "https://www.remotes.com.uy/participar/remate/8643",
-      "totalLotes": 170,
-      "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
-    },
     {
       "id": "8619",
       "nombre": "ULTIMO REMATE DE PINACOTECA 2026 - ARTISTAS NACIONALES E INTERNACIONALES - DESTACAMOS COLECCION PRIVADA DE ITALO URUGUAYA ROSITA DIAZ  - SAUL MERLA - HUGO NANTES - VERNAZZA - DANTE COLA - ANDRES MONTANI - CASTELLANO - BENGOA Y MAS. INFO Y EXHIBICION 096130810",
@@ -94,11 +15,26 @@
       "url": "https://www.remotes.com.uy/participar/remate/8619",
       "totalLotes": 59,
       "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
+    },
+    {
+      "id": "7944",
+      "nombre": "Subasta multirubro, te esperan piezas en bronce y coleccionables como Primus, Simanco/Singer y espada de Toledo, material ferroviario de AFE (almanaque, abonos, libros e itinerario), chapas esmaltadas bombé, cartelería de Sandonato y Russo, pies de lámpara Aladín, faroles, bazar y mas",
+      "empresa": "Flores Montaña Subastas",
+      "departamento": "SALTO",
+      "lugar": "SALTO, SALTO",
+      "fecha": "23/12/2026, 20:00",
+      "fechaISO": "2026-12-23T23:00:00.000Z",
+      "timestamp": 1798066800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/7944",
+      "totalLotes": 91,
+      "vinilos": [],
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8786",
-      "nombre": "Remate virtual de botellas Inéditas antiguas y de colección, ¡Atención coleccionistas y amantes de lo retro! Especial de botellas antiguas, conmemorativas y de época, con piezas nacionales e internacionales que ya no se ven: lácteos históricos (Conaprole, Talar, bocona), aceites uruguayos (Maricarmen Manzanares S.A., industria nacional), gaseosas y cervezas clásicas (Coca-Cola, Pepsi, Crush, Fanta, Salus, Pilsen, Paso de los Toros, Urreta, Biltz, Coral, Sip), líneas ANCAP con tapa original, aguas Lanzos y envases de aluminio sellados.",
+      "nombre": "Remate virtual de botellas Inéditas antiguas y de colección, ¡Atención coleccionistas y amantes de lo retro! Especial de botellas antiguas, conmemorativas y de época, con piezas nacionales e internacionales que ya no se ven: Botellas bolita, Sifones de Vidrio, lácteos históricos (Conaprole, Talar, bocona), aceites uruguayos (Maricarmen Manzanares S.A., industria nacional), gaseosas y cervezas clásicas (Coca-Cola, Pepsi, Crush, Fanta, Salus, Pilsen, Paso de los Toros, Urreta, Biltz, Coral, Sip), líneas ANCAP con tapa original, aguas Lanzos y envases de aluminio sellados.",
       "empresa": "Flores Montaña Subastas",
       "departamento": "SALTO",
       "lugar": "SALTO, SALTO",
@@ -107,9 +43,9 @@
       "timestamp": 1798324200,
       "fechaDudosa": false,
       "url": "https://www.remotes.com.uy/participar/remate/8786",
-      "totalLotes": 97,
+      "totalLotes": 124,
       "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8787",
@@ -341,7 +277,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8746",
@@ -480,7 +416,7 @@
           "anio": "1966",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268680/48467a94bdfb343690bec0adf42c7b37.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=5",
           "motivos": [
@@ -499,7 +435,7 @@
           "anio": "1967",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 460,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268681/6f731af308971ac65f786f574c197f5a.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=6",
           "motivos": [
@@ -518,7 +454,7 @@
           "anio": "1989",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 650,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268682/d9c792a049d7c2c4d59e2b0e3cbb7ae8.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=7",
           "motivos": [
@@ -538,7 +474,7 @@
           "anio": "1972",
           "moneda": "$",
           "base": 500,
-          "oferta": 500,
+          "oferta": 600,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268683/6dbcf570505a3d0868048ab94667e59f.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=8",
           "motivos": [
@@ -633,7 +569,7 @@
           "anio": "1984",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 480,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268688/3f99fcd59b778374ed435092531f2d51.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=13",
           "motivos": [
@@ -671,7 +607,7 @@
           "anio": "1980",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268690/0c72067e4d2eea413b89a16bcb010553.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=15",
           "motivos": [
@@ -728,7 +664,7 @@
           "anio": "1972",
           "moneda": "$",
           "base": 500,
-          "oferta": null,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268693/40ed6834010d222556d590a51e5a3987.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=18",
           "motivos": [
@@ -1013,7 +949,7 @@
           "anio": "1980",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1268722/40216b5fbb50d6621fbc3d29ad8df30a.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=35",
           "motivos": [
@@ -1566,7 +1502,7 @@
           "anio": "1978",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278964/79eb8fcbffd930b3f62876101694d3dc.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=64",
           "motivos": [
@@ -1585,7 +1521,7 @@
           "anio": "1980",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 450,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278965/91d07308d43e76de82b5d6fddfe584e3.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=65",
           "motivos": [
@@ -1604,7 +1540,7 @@
           "anio": "1979",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 400,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278966/92ffc3fff58cd997869a11ddf4e87f3f.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=66",
           "motivos": [
@@ -1699,7 +1635,7 @@
           "anio": "1982",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278971/afef6a7966d8d0c1b7fdd86b2ca4971c.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=71",
           "motivos": [
@@ -1718,7 +1654,7 @@
           "anio": "1982",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 450,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278972/b363a1b458da605294b2a9d155eb30b5.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=72",
           "motivos": [
@@ -1775,7 +1711,7 @@
           "anio": "1978",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278975/d36fe3c91bdcbaec887b4ba4390eb4c2.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=75",
           "motivos": [
@@ -1851,7 +1787,7 @@
           "anio": "1985",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 450,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278979/fc547ee6bd4b899aebe0ceebf407c324.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=79",
           "motivos": [
@@ -2003,7 +1939,7 @@
           "anio": "1977",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 480,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278987/a2115044eb0bfb64b371dd2a3326757f.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=87",
           "motivos": [
@@ -2080,7 +2016,7 @@
           "anio": "1982",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 500,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278991/a6ea227b851c6688163c0904950ddd77.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=91",
           "motivos": [
@@ -2175,7 +2111,7 @@
           "anio": "1984",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278998/bbcf6a95241b49597229a7cd979322af.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=98",
           "motivos": [
@@ -2194,7 +2130,7 @@
           "anio": "1981",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1278999/d4808d086008405c11b09f11921792ea.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=99",
           "motivos": [
@@ -2213,7 +2149,7 @@
           "anio": "1979",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279000/e0f0983600024a1a2c6c0ce4c9a44c7b.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=100",
           "motivos": [
@@ -2232,7 +2168,7 @@
           "anio": "1977",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279001/9b67b980d1b9f1affac11bd0685eb17d.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=101",
           "motivos": [
@@ -2270,7 +2206,7 @@
           "anio": "1976",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 510,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279003/03e8e6a09675a83389225582e4b6d003.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=103",
           "motivos": [
@@ -2441,7 +2377,7 @@
           "anio": "1981",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279012/a046df5b7c8606905a2284670fca96b6.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=112",
           "motivos": [
@@ -2460,7 +2396,7 @@
           "anio": "1987",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279013/f21692abe2e41b0f111477e4d5d9d436.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=113",
           "motivos": [
@@ -2498,7 +2434,7 @@
           "anio": "1979",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279015/59b5d1f6aba5dca14ed641ffecd4ad34.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=115",
           "motivos": [
@@ -2555,7 +2491,7 @@
           "anio": "1974",
           "moneda": "$",
           "base": 300,
-          "oferta": null,
+          "oferta": 300,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279018/1aaf19111cf2ee0ef6dab0dcf5b478f9.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=118",
           "motivos": [
@@ -2574,7 +2510,7 @@
           "anio": "1966",
           "moneda": "$",
           "base": 300,
-          "oferta": 300,
+          "oferta": 350,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279019/4cec5df6e65fa9ba4d64e0c5e196e57f.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=119",
           "motivos": [
@@ -2612,7 +2548,7 @@
           "anio": "1991",
           "moneda": "$",
           "base": 500,
-          "oferta": null,
+          "oferta": 660,
           "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1279021/d7990fadd13f578bd7f71251caed4ad9.jpeg",
           "enlaceLote": "https://www.remotes.com.uy/participar/remate/8746?lote=121",
           "motivos": [
@@ -2621,7 +2557,41 @@
           ]
         }
       ],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
+    },
+    {
+      "id": "8687",
+      "nombre": "GRAN REMATE MULTIRUBRO, JUGETERÍA, ADORNOS, PIEZAS DE COLECCIÓN Y MÁS",
+      "empresa": "Remates Squadroni",
+      "departamento": "Montevideo",
+      "lugar": "Tristan Narvaja 1724 ( Montevideo), Montevideo",
+      "fecha": "28/12/2026, 15:00",
+      "fechaISO": "2026-12-28T18:00:00.000Z",
+      "timestamp": 1798480800,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8687",
+      "totalLotes": 102,
+      "vinilos": [
+        {
+          "id": 1258458,
+          "lote": "56",
+          "titulo": "Banda Sonora Original \"Naranja Mecánica\" de Stanley Kubrick - Vinilo",
+          "descripcion": null,
+          "artista": "Stanley Kubrick",
+          "album": "Naranja Mecánica",
+          "sello": null,
+          "anio": null,
+          "moneda": "$",
+          "base": 300,
+          "oferta": 300,
+          "imagen": "https://static3.remotes.com.uy/img/thumb/800/files/items/1258458/69f55b3bf9416b8bf43ebfd397c883fb.jpg",
+          "enlaceLote": "https://www.remotes.com.uy/participar/remate/8687?lote=56",
+          "motivos": [
+            "dice \"vinilo\""
+          ]
+        }
+      ],
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8745",
@@ -2673,7 +2643,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8772",
@@ -2688,7 +2658,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8772",
       "totalLotes": 136,
       "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8680",
@@ -2703,7 +2673,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
     },
     {
       "id": "8773",
@@ -2718,7 +2688,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8773",
       "totalLotes": 112,
       "vinilos": [],
-      "datosDe": "2026-12-21T11:36:24.029Z"
+      "datosDe": "2026-12-22T02:36:46.943Z"
     }
   ]
 }
