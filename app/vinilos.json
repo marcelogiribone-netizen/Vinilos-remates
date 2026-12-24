@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T01:17:16.173Z",
+  "generado": "2026-12-24T11:14:11.716Z",
   "fallos": 0,
   "remates": [
     {
@@ -15,7 +15,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8786",
       "totalLotes": 136,
       "vinilos": [],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8787",
@@ -247,7 +247,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8746",
@@ -2527,7 +2527,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8687",
@@ -2561,7 +2561,7 @@
           ]
         }
       ],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8745",
@@ -2613,7 +2613,22 @@
           ]
         }
       ],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
+    },
+    {
+      "id": "8817",
+      "nombre": "Remate inaugural- Liquidación de casa en La Blanqueada _ Mobiliario, antigüedades, objetos decorativos , monedas, alianzas de oro. Retiro exclusivamente en monte caseros 3132 los días 30/12 y",
+      "empresa": "Yanayna Quinteiro",
+      "departamento": "Montevideo",
+      "lugar": "18 de julio 1275, local 28, Montevideo",
+      "fecha": "29/12/2026, 19:30",
+      "fechaISO": "2026-12-29T22:30:00.000Z",
+      "timestamp": 1798583400,
+      "fechaDudosa": false,
+      "url": "https://www.remotes.com.uy/participar/remate/8817",
+      "totalLotes": 149,
+      "vinilos": [],
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8779",
@@ -2628,7 +2643,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8779",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8818",
@@ -2643,7 +2658,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8818",
       "totalLotes": 96,
       "vinilos": [],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8772",
@@ -2658,7 +2673,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8772",
       "totalLotes": 139,
       "vinilos": [],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8680",
@@ -2673,7 +2688,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8680",
       "totalLotes": 101,
       "vinilos": [],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     },
     {
       "id": "8773",
@@ -2688,7 +2703,7 @@
       "url": "https://www.remotes.com.uy/participar/remate/8773",
       "totalLotes": 112,
       "vinilos": [],
-      "datosDe": "2026-12-24T01:17:16.173Z"
+      "datosDe": "2026-12-24T11:14:11.716Z"
     }
   ]
 }
